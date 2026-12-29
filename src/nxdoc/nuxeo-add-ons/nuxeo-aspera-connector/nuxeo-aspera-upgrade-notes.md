@@ -38,16 +38,16 @@ Updating the Connector to version 3.0.0 is not recommended if you have _ongoing_
 `aspera.download.access.key.id`
 `aspera.download.access.key.secret`</td>
 <td colspan="1">Fixed existing typo for `acess` in these parameters</td>
-<td colspan="1">[NXP-28399](https://jira.nuxeo.com/browse/NXP-28399)</td>
+<td colspan="1">[NXP-16487](https://hyland-sync.atlassian.net/browse/NXP-16487)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.s3storage.useDirectUpload = true`</td>
 <td colspan="1">Value no longer necessary for the Nuxeo Aspera Connector (keep if used for other Nuxeo features) </td>
-<td colspan="1">[NXP-29548](https://jira.nuxeo.com/browse/NXP-29548)</td>
+<td colspan="1">[NXP-29548 (Internal)](https://hyland.atlassian.net/browse/NXP-29548)</td>
 </tr>
 <td colspan="1">`nuxeo.s3storage.transient.roleArn`</td>
 <td colspan="1">Value no longer necessary for the Nuxeo Aspera Connector (keep if used for other Nuxeo features)</td>
-<td colspan="1">[NXP-29548](https://jira.nuxeo.com/browse/NXP-29548)</td>
+<td colspan="1">[NXP-29548 (Internal)](https://hyland.atlassian.net/browse/NXP-29548)</td>
 </tr>
 </tbody>
 </table>
@@ -65,64 +65,64 @@ Updating the Connector to version 3.0.0 is not recommended if you have _ongoing_
 
 `updateTransferStatuses` deprecated - use `syncTransfer`(CoreSession, String) instead.
 
-See [NXP-29425](https://jira.nuxeo.com/browse/NXP-29425).
+See [NXP-9690](https://hyland-sync.atlassian.net/browse/NXP-9690).
 
 ### Transfer 'tab' Behavior
 
 - `nuxeo-aspera-upload-page` element: Replaced `aspera-tab-update` event by `aspera-page-update` event.
 - `nuxeo-aspera-page` element: changed `selectedtab` property into `selectedPage` property.
 
-See [NXP-29130](https://jira.nuxeo.com/browse/nxp-29130).
+See [NXP-9783](https://hyland-sync.atlassian.net/browse/NXP-9783).
 
 ### Transfer Page
 
 - On `nuxeo-aspera-transfer-page`: removes property `transferGroups`.
 
-See [NXP-29497](https://jira.nuxeo.com/browse/nxp-29497)
+See [NXP-3334](https://hyland-sync.atlassian.net/browse/NXP-3334)
 
 - `nuxeo-aspera-transfer-page` element: removes properties aggregates, params and quickFilters.
 
-See [NXP-29592](https://jira.nuxeo.com/browse/nxp-29592).
+See [NXP-3335](https://hyland-sync.atlassian.net/browse/NXP-3335).
 
 - `nuxeo-aspera-transfer-page` element removes properties: `transfers`, `offset` and `isPreviousPageAvailable`
 
-See [NXP-29282](https://jira.nuxeo.com/browse/nxp-29282).
+See [NXP-25376](https://hyland-sync.atlassian.net/browse/NXP-25376).
 
 ### Storing Message Files
 
 Deprecated `getOrCreateTransferDocument` methods (which was a deprecated Aspera method).
 
-See [NXP-29590](https://jira.nuxeo.com/browse/NXP-29590).
+See [NXP-29590 (Internal)](https://hyland.atlassian.net/browse/NXP-29590).
 
 ### Workers' Status
 
 Deprecated `bmExecute(Transfer transfer)` and introduces `bmExecute()` instead.
 
-See [NXP-29589](https://jira.nuxeo.com/browse/NXP-29589).
+See [NXP-9618](https://hyland-sync.atlassian.net/browse/NXP-9618).
 
 ### Transfer Change Event
 
 `transfer-changed` event is deprecated, use `aspera-uploads-refresh` instead.
 
-See [NXP-29302](https://jira.nuxeo.com/browse/nxp-29302).
+See [NXP-9727](https://hyland-sync.atlassian.net/browse/NXP-9727).
 
 ### Aspera Connect Download
 
 Removes `linkActive` and `download` properties from `nuxeo-aspera-connect`.
 
-See [NXP-28412](https://jira.nuxeo.com/browse/NXP-28412).
+See [NXP-9956](https://hyland-sync.atlassian.net/browse/NXP-9956).
 
 ### Transfer Complete Event
 
 Removed the `aspera-transfer-complete` event and its listeners. From now on, there is no such event being fired.
 
-See [NXP-29467](https://jira.nuxeo.com/browse/nxp-29467).
+See [NXP-25338](https://hyland-sync.atlassian.net/browse/NXP-25338).
 
 ### Transfer Edit
 
 Removed `nuxeo-aspera-upload-edit-dialog` element.
 
-See [NXP-28207](https://jira.nuxeo.com/browse/nxp-28207).
+See [NXP-9998](https://hyland-sync.atlassian.net/browse/NXP-9998).
 
 ## Complementary Information
 

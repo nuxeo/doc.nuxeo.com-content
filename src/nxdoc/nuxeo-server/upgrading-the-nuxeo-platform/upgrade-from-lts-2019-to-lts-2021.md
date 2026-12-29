@@ -40,7 +40,7 @@ nuxeo.thumbnail.transaction.timeout.seconds=300
 
 Note that the limit is set at the transaction level (and not at the command level) because thumbnail generation may involve multiple commands.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30438](https://jira.nuxeo.com/browse/NXP-30438)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9414](https://hyland-sync.atlassian.net/browse/NXP-9414)
 
 #### Enable Log4j Filter to Conceal Sensitive Data {{> tag 'Since 2021.2'}}
 
@@ -62,7 +62,7 @@ See the example below:
     </Rewrite>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30079](https://jira.nuxeo.com/browse/NXP-30079)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30079 (Internal)](https://hyland.atlassian.net/browse/NXP-30079)
 
 #### Disable Tomcat AJP Connector
 
@@ -79,7 +79,7 @@ If one is sure that the AJP port cannot be accessed by any untrusted hosts, then
 - `nuxeo.server.ajp.enabled=true`
 - `nuxeo.server.ajp.secretRequired=false`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28703](https://jira.nuxeo.com/browse/NXP-28703)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25500](https://hyland-sync.atlassian.net/browse/NXP-25500)
 
 #### Allow Some Runtime Configuration in Nuxeo Docker Images
 
@@ -97,7 +97,7 @@ JAVA_OPTS=-XX:InitialRAMPercentage=3 -XX:MaxRAMPercentage=25
 
 See the best practices about the [Java Virtual Machine Settings]({{page version='' space='nxdoc' page='setup-best-practices'}}#java-virtual-machine-settings) for more information.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28145](https://jira.nuxeo.com/browse/NXP-28145)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10024](https://hyland-sync.atlassian.net/browse/NXP-10024)
 
 #### Create ClusterService to Hold Cluster Node Info
 
@@ -112,9 +112,9 @@ You should specify a `nuxeo.cluster.nodeid` even if you don't activate clusterin
 
 The previous Framework properties (`repository.clustering.enabled=true`, `repository.clustering.id=...`) are still available for backward compatibility.
 
-Note that `repository.clustering.delay` still exists but is only meaningful for VCS when used with the legacy and deprecated JDBCClusterInvalidator (which is not the default anymore since Nuxeo 9.1 ([NXP-21801](https://jira.nuxeo.com/browse/NXP-21801))).
+Note that `repository.clustering.delay` still exists but is only meaningful for VCS when used with the legacy and deprecated JDBCClusterInvalidator (which is not the default anymore since Nuxeo 9.1 ([NXP-6293](https://hyland-sync.atlassian.net/browse/NXP-6293))).
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25499](https://jira.nuxeo.com/browse/NXP-25499)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10471](https://hyland-sync.atlassian.net/browse/NXP-10471)
 
 ### Behavior Changes
 
@@ -131,7 +131,7 @@ In order to not pollute the log if failures happen for all /runningstatus check,
     </Logger>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30100](https://jira.nuxeo.com/browse/NXP-30100)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9501](https://hyland-sync.atlassian.net/browse/NXP-9501)
 
 #### `RemoteIpValve` Added to the Tomcat Configuration {{> tag 'Since 2021.2'}}
 
@@ -139,7 +139,7 @@ The RemoteIp Valve has been added by default to the Tomcat configuration.
 
 This valve replaces the apparent client remote IP address and hostname for the request with the IP address list presented by a proxy or a load balancer via a request header.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25667](https://jira.nuxeo.com/browse/NXP-25667)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10431](https://hyland-sync.atlassian.net/browse/NXP-10431)
 
 #### Configuration Generator Refactoring {{> tag 'Since 2021.2'}}
 
@@ -149,7 +149,7 @@ The new class ConfigurationHolder is the new first citizen to get the Nuxeo Conf
 
 You now can use `nuxeo.append.templates.SOMETHING=A_TEMPLATE` parameter in `nuxeo.conf` to append templates to load by the configuration generator.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25667](https://jira.nuxeo.com/browse/NXP-25667)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10431](https://hyland-sync.atlassian.net/browse/NXP-10431)
 
 #### Strict Mode by Default for `nuxeoctl` Start
 
@@ -162,7 +162,7 @@ To start a Nuxeo server but aborting in error the start command when a component
 $ nuxeoctl start --lenient
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-20418](https://jira.nuxeo.com/browse/NXP-20418)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-11278](https://hyland-sync.atlassian.net/browse/NXP-11278)
 
 ## Core Storage
 
@@ -176,7 +176,7 @@ In order to improve the search by blob key in the existing databases, an index s
 db.default.createIndex({"ecm:blobKeys": 1})
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29516](https://jira.nuxeo.com/browse/NXP-29516)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-3971](https://hyland-sync.atlassian.net/browse/NXP-3971)
 
 #### Use partialFilterExpression on parentId When Creating the Unique Index to Avoid Duplicates {{> tag 'Since 2021.15'}}
 
@@ -188,21 +188,21 @@ db.default.dropIndex("ecm:parentId_1_ecm:name_1");
 
 As a workaround, you can configure the nuxeo.db.indexes.create property to false in nuxeo.conf.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30638](https://jira.nuxeo.com/browse/NXP-30638)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25092](https://hyland-sync.atlassian.net/browse/NXP-25092)
 
 ### Behavior Changes
 
 #### Adjust the Mongodb Query Maxtime With Transaction Timeout {{> tag 'Since 2021.2'}}
 
-The maximum query execution time on MongoDB side is now aligned with the Nuxeo transaction. The configurable maxTime introduced in [NXP-29112](https://jira.nuxeo.com/browse/NXP-29112) is only used when queries are performed outside of a transaction.
+The maximum query execution time on MongoDB side is now aligned with the Nuxeo transaction. The configurable maxTime introduced in [NXP-9788](https://hyland-sync.atlassian.net/browse/NXP-9788) is only used when queries are performed outside of a transaction.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30045](https://jira.nuxeo.com/browse/NXP-30045)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-3949](https://hyland-sync.atlassian.net/browse/NXP-3949)
 
 #### MongoDB Repository Configuration Descriptors
 
 Contributions including a MongoDB `nativeId`, `sequenceBlockSize` or `childNameUniqueConstraintEnabled` are now correctly merged.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28770](https://jira.nuxeo.com/browse/NXP-28770)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25484](https://hyland-sync.atlassian.net/browse/NXP-25484)
 
 #### Document Creator And Contributors Injection/Impersonation
 
@@ -247,7 +247,7 @@ You can also relax the constraint on a secured property, for example dc:creator 
 </component>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27137](https://jira.nuxeo.com/browse/NXP-27137)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27137 (Internal)](https://hyland.atlassian.net/browse/NXP-27137)
 
 #### S3 Transfer Parameters Configurable {{> tag 'Since 2021.11'}}
 
@@ -280,7 +280,7 @@ The following nuxeo.conf properties have been added:
 `nuxeo.s3storage.user.agent.prefix`, empty string by default
 `nuxeo.s3storage.user.agent.suffix`, empty string by default
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30797](https://jira.nuxeo.com/browse/NXP-30797)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9339](https://hyland-sync.atlassian.net/browse/NXP-9339)
 
 #### Improve KV TransientStore GC Resiliency {{> tag 'Since 2021.17'}}
 
@@ -290,7 +290,7 @@ In this case, it is recommended to purge manually all objects older than 3 days 
 
 This can be done using scripts or by creating an Object Lifecycle Management rule with a correct prefix `/transient_*/`.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30851](https://jira.nuxeo.com/browse/NXP-30851)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16196](https://hyland-sync.atlassian.net/browse/NXP-16196)
 
 ## Nuxeo API Changes
 
@@ -321,7 +321,7 @@ This can be done using scripts or by creating an Object Lifecycle Management rul
   AnnotationAdapter#getComments(@QueryParam("annotationIds") List<String> annotationIds)
   ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29610](https://jira.nuxeo.com/browse/NXP-29610)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9613](https://hyland-sync.atlassian.net/browse/NXP-9613)
 
 ### Remove "session id" Notion From CoreSession and DocumentModel
 
@@ -366,7 +366,7 @@ Removed methods/fields/classes (these were INTERNAL implementation details):
 - `SessionInfo`
 - `SIDGenerator`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28799](https://jira.nuxeo.com/browse/NXP-28799)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-6041](https://hyland-sync.atlassian.net/browse/NXP-6041)
 
 ### ConfigurationService API
 
@@ -377,7 +377,7 @@ APIs below were deprecated:
 - boolean `isBooleanPropertyTrue(String)` in favor of boolean `isBooleanTrue(String)` (same behavior)
 - boolean `isBooleanPropertyFalse(String)` in favor of boolean `isBooleanFalse(String)` - new API returns true if and only if property value is false, it wasn't the case for `isBooleanPropertyFalse` which returns true if property value is not blank and is not `true`.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26181](https://jira.nuxeo.com/browse/NXP-26181)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10325](https://hyland-sync.atlassian.net/browse/NXP-10325)
 
 ### Cannot use multi repository (XA mode) with PostgreSQL
 
@@ -392,7 +392,7 @@ Instead, the following APIs should be used:
 - `TransactionHelper.runInNewTransaction`
 - `TransactionHelper.runWithoutTransaction`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-274915](https://jira.nuxeo.com/browse/NXP-27491)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-14610](https://hyland-sync.atlassian.net/browse/NXP-14610)
 
 ## Operations and Automation
 
@@ -401,13 +401,13 @@ Instead, the following APIs should be used:
 Result of a GET call to an operation's @async adapter is now always JSON.
 Previously when the result of the operation had a URL we returned a redirect to download the file but, in order to workaround the opaque redirect limitation, we are now returning the JSON object with the absolute URL. Clients should follow the URL manually to trigger the download.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28608](https://jira.nuxeo.com/browse/NXP-28608)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-14566](https://hyland-sync.atlassian.net/browse/NXP-14566)
 
 ### Operation Document.AddPermission "users" Field Now Supports Stringlist
 
 `Document.AddPermission` operation use now StringList type for users field.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26773](https://jira.nuxeo.com/browse/NXP-26773)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25822](https://hyland-sync.atlassian.net/browse/NXP-25822)
 
 ### Error Management on Invalid Operation/Chain/Codec Registration
 
@@ -419,7 +419,7 @@ The following issue will now prevent server from starting in strict mode:
 - invalid operation class declaration (class not found or not an operation)
 - invalid automation codec class declaration (class not found or not a codec)
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29499](https://jira.nuxeo.com/browse/NXP-29499)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25331](https://hyland-sync.atlassian.net/browse/NXP-25331)
 
 ### Fn.htmlEscape is Now Available in JS Automation
 
@@ -449,7 +449,7 @@ PlatformFunctions pf = new PlatformFunctions();
 String nxqlEscaped = pf.nxqlEscape(nxql);
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27294](https://jira.nuxeo.com/browse/NXP-27294)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25749](https://hyland-sync.atlassian.net/browse/NXP-25749)
 
 ### Make Tests Stop Depending on nuxeo-automation-client
 
@@ -467,7 +467,7 @@ becomes:
 protected HttpAutomationSession clientSession;
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28581](https://jira.nuxeo.com/browse/NXP-28581)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-6050](https://hyland-sync.atlassian.net/browse/NXP-6050)
 
 ### Rename the Parameter "overwite" of filemanager.import to "overwrite"
 
@@ -476,7 +476,7 @@ In the FileManager.Import operation, the misspelled param `overwite` has been re
 - `overwite` is now deprecated, no more used and replaced by `overwrite`.
 - `overwite` is kept as an alias for backward compatibility.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29286](https://jira.nuxeo.com/browse/NXP-29286)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25375](https://hyland-sync.atlassian.net/browse/NXP-25375)
 
 ### Allow Automation Contributions to be Disabled {{> tag 'Since 2021.17'}}
 
@@ -507,7 +507,7 @@ If you contribute to an operation and want to call it by an alias, you need to c
 </component>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30761](https://jira.nuxeo.com/browse/NXP-30761)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-3919](https://hyland-sync.atlassian.net/browse/NXP-3919)
 
 ## Workflow
 
@@ -519,7 +519,7 @@ A warning is logged when assigning an unauthorized workflow global variable inst
 
 Assigning an unauthorized workflow global variable won't throw an exception anymore but log a warning. The assignment is ignored.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30589](https://jira.nuxeo.com/browse/NXP-30589)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16236](https://hyland-sync.atlassian.net/browse/NXP-16236)
 
 #### Cluster-Wide Lock for the Workflow Model Import {{> tag 'Since 2021.2'}}
 
@@ -539,13 +539,13 @@ org.nuxeo.workflow.cluster.start.duration=1m
 
 In case where there's a startup crash while a lock is held, it may be necessary to manually cleanup the key/value store of its lock. The key corresponding to the lock is visible when using Redis with KEYS `nuxeo:cluster:*`, in this case `nuxeo:cluster:start-workflows-default` for the initialization of the workflows of the default repository. For a MongoDB key/value store, the keys are stored in the collection kv.cluster
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30135](https://jira.nuxeo.com/browse/NXP-30135)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9492](https://hyland-sync.atlassian.net/browse/NXP-9492)
 
 #### Workflow Page Providers Now Used the `ecm:isTrashed` Attribute
 
 Workflow page providers now used the `ecm:isTrashed` attribute.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29183](https://jira.nuxeo.com/browse/NXP-29183)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16385](https://hyland-sync.atlassian.net/browse/NXP-16385)
 
 ## Rendition
 
@@ -563,7 +563,7 @@ The limit can be tuned with:
 nuxeo.picture.views.transaction.timeout.seconds=300
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30369](https://jira.nuxeo.com/browse/NXP-30369)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9432](https://hyland-sync.atlassian.net/browse/NXP-9432)
 
 #### Add Explicit Timeout on Video Conversion {{> tag 'Since 2021.6'}}
 
@@ -593,7 +593,7 @@ If you encounter indexing errors because of negative startOffset, your mapping n
 If you have overridden the Elastic mapping then follow the recommended changes in the ticket.
 Then you need to reindex the repository, visit the [related documentation]({{page page='search-setup'}}#rebuilding-the-repository-index) for more information.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30785](https://jira.nuxeo.com/browse/NXP-30785)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16201](https://hyland-sync.atlassian.net/browse/NXP-16201)
 
 #### Default Elasticsearch Timeout Increased for the Write Operation {{> tag 'Since 2021.5'}}
 
@@ -601,7 +601,7 @@ A longer Elastic timeout is used for write operation.
 
 By default, we have changed it from 60 sec to 120 sec.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30470](https://jira.nuxeo.com/browse/NXP-30470)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9410](https://hyland-sync.atlassian.net/browse/NXP-9410)
 
 #### Update Your Custom Elasticsearch Settings and Mapping
 
@@ -676,7 +676,7 @@ The new way to expose the ES hints is by creating a contribution as below:
 
 More details in the [Nuxeo How to documentation]({{page space='nxdoc' page='how-to-make-elasticsearch-hints-extension-point'}})
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-21874](https://jira.nuxeo.com/browse/NXP-21874)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-11051](https://hyland-sync.atlassian.net/browse/NXP-11051)
 
 #### Add property to set max_expansion on match_phrase_prefix operator {{> tag 'Since 2021.17'}}
 
@@ -688,7 +688,7 @@ Max expansions can be configured through the Configuration service with a contri
     </extension>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30878](https://jira.nuxeo.com/browse/NXP-30878)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9325](https://hyland-sync.atlassian.net/browse/NXP-9325)
 
 ### Upgrade Elasticsearch to 7.x
 
@@ -751,7 +751,7 @@ elasticsearch.bulk.index.submit.partitions=8
 Where concurrency is the number of threads per node and partitions value fixes the maximum concurrency at the cluster level.
 Note that partitions value is taken into account only when creating Kafka topic.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30536](https://jira.nuxeo.com/browse/NXP-30536)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9401](https://hyland-sync.atlassian.net/browse/NXP-9401)
 
 ### Deletion BAF Action Now Runs With `SYSTEM_USERNAME`
 
@@ -761,7 +761,7 @@ The problem is that we pass the current session's principal to run the action wh
 
 To fix that, we now run the `DeletionAction` as `SYSTEM_USER`.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30661](https://jira.nuxeo.com/browse/NXP-30661)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16224](https://hyland-sync.atlassian.net/browse/NXP-16224)
 
 ## Import
 
@@ -784,13 +784,13 @@ This means that you no longer need to add control to avoid an empty filename out
 +        String filename = FileManagerUtils.fetchFileName(context.getFileName());
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26780](https://jira.nuxeo.com/browse/NXP-26780)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25821](https://hyland-sync.atlassian.net/browse/NXP-25821)
 
 #### Don't Timeout During Long Imports
 
-It is no more possible to call `FileManager.Import` in a sychronous event, it has to be done in an asynchronous event. See [NXP-28534](https://jira.nuxeo.com/browse/NXP-28534).
+It is no more possible to call `FileManager.Import` in a sychronous event, it has to be done in an asynchronous event. See [NXP-25531](https://hyland-sync.atlassian.net/browse/NXP-25531).
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27346](https://jira.nuxeo.com/browse/NXP-27346)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10177](https://hyland-sync.atlassian.net/browse/NXP-10177)
 
 ## Monitoring
 
@@ -830,13 +830,13 @@ nuxeo.elasticsearch.service.timer{service=service}
 nuxeo.cache.*{cache=$cache}
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28639](https://jira.nuxeo.com/browse/NXP-28639)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9904](https://hyland-sync.atlassian.net/browse/NXP-9904)
 
 #### Change Default Datadog Poll Intervar to 1min
 
 The option to configure the metrics poll interval for Datadog is now `metrics.datadog.pollInterval` and default is 60 (previously `datadog.pollinterval=10`)
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28760](https://jira.nuxeo.com/browse/NXP-28760)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9877](https://hyland-sync.atlassian.net/browse/NXP-9877)
 
 ## Authentication, User Management and Permissions
 
@@ -854,7 +854,7 @@ nuxeo.work.queue.raclupdate.enabled=false
 nuxeo.work.queue.raclupdate.threads=4
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30541](https://jira.nuxeo.com/browse/NXP-30541)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-3924](https://hyland-sync.atlassian.net/browse/NXP-3924)
 
 ## Nuxeo Streams
 
@@ -866,7 +866,7 @@ The SSL keystore is not mandatory for all Kafka setups. Kafka can work with seve
 
 The best way to infer the need for an SSL keystore is to check if its path is set up in the configuration.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27904](https://jira.nuxeo.com/browse/NXP-27904)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16534](https://hyland-sync.atlassian.net/browse/NXP-16534)
 
 #### Namespaces for Stream and Consumer Group Names Stream and Consumer Group Names Have Changed
 
@@ -889,7 +889,7 @@ or you get:
 IllegalArgumentException: Invalid name without namespace: 'foo.bar'
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28877](https://jira.nuxeo.com/browse/NXP-28877)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9845](https://hyland-sync.atlassian.net/browse/NXP-9845)
 
 ## WorkManager
 
@@ -910,13 +910,13 @@ Example of invocation:
 curl -X POST "http://localhost:8080/nuxeo/site/automation/WorkManager.RunWorkInFailure" -u Administrator:Administrator -H 'content-type: application/json' -d '{"params":{"dryRun": true, "categoryFilter": "elasticSearchIndexing"},"context":{}}'
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30450](https://jira.nuxeo.com/browse/NXP-30450)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25141](https://hyland-sync.atlassian.net/browse/NXP-25141)
 
 #### StreamWorkManager Workaround for Large Work
 
 The wrongly named class `LogConfigDescriptor.StreamDescriptor` has been renamed to `LogConfigDescriptor.LogDescriptor`.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26691](https://jira.nuxeo.com/browse/NXP-26691)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25840](https://hyland-sync.atlassian.net/browse/NXP-25840)
 
 ## Addons
 
@@ -926,7 +926,7 @@ Web UI does not display anymore a preview for unsupported MIME types.
 
 PDF rendition is no longer listed in available renditions when no converter is found for a document's main blob given MIME type.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30643](https://jira.nuxeo.com/browse/NXP-30643)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-14464](https://hyland-sync.atlassian.net/browse/NXP-14464)
 
 ### Web UI - Take Into Account the Commentable Facet
 
@@ -943,7 +943,7 @@ Note that on 10.10, this check will only be done when setting the `org.nuxeo.web
 
 to avoid a breaking change.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27963](https://jira.nuxeo.com/browse/NXP-27963)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25637](https://hyland-sync.atlassian.net/browse/NXP-25637)
 
 ### Web UI - Leverage Validation Report Client Side and Allow Async Layout Validation
 
@@ -957,7 +957,7 @@ throw new DocumentValidationException("your.error.message");
 
 in a synchronous listener on **aboutToCreate** or **beforeDocumentModification**. Note that your listener must bubble the exception to prevent the creation or modification. The error message of the exception will be translated Web UI (client) side and reported at the top of the create or edit form.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27982](https://jira.nuxeo.com/browse/NXP-27982)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10071](https://hyland-sync.atlassian.net/browse/NXP-10071)
 
 ### Web UI - Integrate Spreadsheet App Code in Nuxeo-Spreadsheet Web UI Addon
 
@@ -965,13 +965,13 @@ Nuxeo Spreadsheet is no longer a marketplace package, it is bundled with Web UI 
 To enable Nuxeo Spreadsheet the new configuration property `org.nuxeo.web.ui.spreadsheet.enabled` should be set to `true`:
 `<extension target="org.nuxeo.runtime.ConfigurationService" point="configuration"> <property name="org.nuxeo.web.ui.spreadsheet.enabled">true</property> </extension>`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27416](https://jira.nuxeo.com/browse/NXP-27416)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-1443](https://hyland-sync.atlassian.net/browse/NXP-1443)
 
 ### Web UI - Fix Selection Toolbar in Ordered Folders
 
 Content distributed to "selectionActions" slot in `<nuxeo-results>` is no longer wrapped with a `<nuxeo-actions-menu>`. When overriding the default content be sure to wrap the actions or the `<nuxeo-slot>` with a `<nuxeo-actions-menu>` if you want to keep previous behavior.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28977](https://jira.nuxeo.com/browse/NXP-28977)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25449](https://hyland-sync.atlassian.net/browse/NXP-25449)
 
 ### Web UI - Allow using automation API in nuxeo-page-provider
 
@@ -984,7 +984,7 @@ which by default is `GET` but can be changed to `POST`, in which case search req
 </extension>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29126](https://jira.nuxeo.com/browse/NXP-29126)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9785](https://hyland-sync.atlassian.net/browse/NXP-9785)
 
 ### Retention - Directories Shouldn’t Be Internationalized
 
@@ -992,7 +992,7 @@ The vocabularies `RetentionEvent` and `RetentionEnd` are now normal vocabularies
 
 The corresponding tables must be dropped and they will be recreated on next startup.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28809](https://jira.nuxeo.com/browse/NXP-28809)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9865](https://hyland-sync.atlassian.net/browse/NXP-9865)
 
 ## Miscellaneous
 
@@ -1013,13 +1013,13 @@ Maven dependency to add:
 </dependency>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26710](https://jira.nuxeo.com/browse/NXP-26710)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-10254](https://hyland-sync.atlassian.net/browse/NXP-10254)
 
 #### Fix Collections Drawer Refresh When Trashing/Restoring a Collection
 
 The `nuxeo-documents-untrashed` event payload is now consistent with the other similar event payloads and, instead of having only documents uids, contains the complete documents.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28902](https://jira.nuxeo.com/browse/NXP-28902)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16424](https://hyland-sync.atlassian.net/browse/NXP-16424)
 
 #### Quota Exception Not Raised When Version Is Incremented
 
@@ -1027,13 +1027,13 @@ Behavior of quota computation and check has changed for versioning.
 
 Now we compute and check the quotas on the `aboutToCheckIn` event instead of computing the quotas on the `documentCheckedIn` one and checking the quotas on the `documentCheckedOut` one.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26841](https://jira.nuxeo.com/browse/NXP-26841)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16667](https://hyland-sync.atlassian.net/browse/NXP-16667)
 
 #### Fix Retrieval of Personal Workspace for User With Special Characters
 
 Retrieving a User Workspace through UserWorkspaceService requires that the user (NuxeoPrincipal) exists in the Nuxeo Platform.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26003](https://jira.nuxeo.com/browse/NXP-26003)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16761](https://hyland-sync.atlassian.net/browse/NXP-16761)
 
 #### Don't Do Orphan Versions Cleanup by Default
 
@@ -1046,7 +1046,7 @@ Orphan versions cleanup is now disabled by default, and can be re-enabled (if it
 </extension>
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-24819](https://jira.nuxeo.com/browse/NXP-24819)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26192](https://hyland-sync.atlassian.net/browse/NXP-26192)
 
 #### Fix Some Nuxeo Maven Groups
 
@@ -1057,7 +1057,7 @@ Old groupId:artifactId --> new groupId:artifactId for the following maven module
 - `org.nuxeo:nuxeo-platform-lang-ext-incomplete` --> `org.nuxeo.ecm.platform:nuxeo-platform-lang-ext-incomplete`
 - `org.nuxeo.binary.metadata:nuxeo-binary-metadata` --> `org.nuxeo.ecm.platform:nuxeo-binary-metadata`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29046](https://jira.nuxeo.com/browse/NXP-29046)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9805](https://hyland-sync.atlassian.net/browse/NXP-9805)
 
 #### Document.Lock Can Be Call Several Times for the Same User
 
@@ -1065,7 +1065,7 @@ The behavior of `AbstractSession.setLock` has been modified to meet the requirem
 
 Now if you try to lock a document locked by you, you will only get your original lock.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-24359](https://jira.nuxeo.com/browse/NXP-24359)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26284](https://hyland-sync.atlassian.net/browse/NXP-26284)
 
 #### Document Path Not Available in emptyDocumentmodelCreated Event Context
 
@@ -1073,7 +1073,7 @@ Now if you try to lock a document locked by you, you will only get your original
 
 If `DocumentModel#getRef` was wrongly used to test if a document is saved or not, code must be updated to rely on `DocumentModel#getId` instead.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-26903](https://jira.nuxeo.com/browse/NXP-26903)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16658](https://hyland-sync.atlassian.net/browse/NXP-16658)
 
 #### Upgrade to Apache PDFBox 2.0.24 {{> tag 'Since 2021.11'}}
 
@@ -1081,7 +1081,7 @@ The upgrade of Apache PDFBox from 1.8.16 to 2.0.24 introduces breaking changes t
 
 See the [Migration to PDFBox 2.0.0](https://pdfbox.apache.org/2.0/migration.html) guide.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA tickets [NXP-28825](https://jira.nuxeo.com/browse/NXP-28825) and [NXP-30662](https://jira.nuxeo.com/browse/NXP-30662)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA tickets [NXP-9860](https://hyland-sync.atlassian.net/browse/NXP-9860) and [NXP-1080](https://hyland-sync.atlassian.net/browse/NXP-1080)
 
 #### Upgrade to mockserver-netty 5.10.0
 
@@ -1112,7 +1112,7 @@ try (MockServerClient client = new MockServerClient("localhost", PORT)) {
 }
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28818](https://jira.nuxeo.com/browse/NXP-28818)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16432](https://hyland-sync.atlassian.net/browse/NXP-16432)
 
 #### Remove the assignment to the ZIP extra field to produce correct ZIP
 
@@ -1128,7 +1128,7 @@ This could be interesting if you want to open the produced archive with external
 
 This property has `true` as default as disabling this behavior may impact performance when re-importing to Nuxeo the archive.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30713](https://jira.nuxeo.com/browse/NXP-30713)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-25072](https://hyland-sync.atlassian.net/browse/NXP-25072)
 
 #### Bulk SetPropertiesAction - VersioningOption parameter does not take effect when Versioning Service is extended via XML Extension
 
@@ -1150,7 +1150,7 @@ In addition to disable the automatic versioning system for `setProperties` actio
 In a more general way, the system has been disabled in the code paths where auto checkout was disabled.
 This can impact positively performance by avoiding version creation on the above low-level updates.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-30700](https://jira.nuxeo.com/browse/NXP-30700)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9361](https://hyland-sync.atlassian.net/browse/NXP-9361)
 
 ## Farewell
 
@@ -1200,13 +1200,13 @@ Behavior change:
 
 - `NuxeoAuthenticationPlugin.handleRetrieveIdentity` should now contain all the authentication code, and return a `UserIdentificationInfo with credentialsChecked = true` (using the 1-arg constructor) if the credentials have already been checked by the auth plugin itself. Otherwise the method may return a `UserIdentificationInfo` that includes a username and password, to let the generic filter check the password against the UserManager.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-27942](https://jira.nuxeo.com/browse/NXP-27942)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-6072](https://hyland-sync.atlassian.net/browse/NXP-6072)
 
 ### Remove Deprecated `org.nuxeo.ecm.core.model.LockManager`
 
 The internal interface `org.nuxeo.ecm.core.model.LockManager` has been removed, `org.nuxeo.ecm.core.api.lock.LockManager` should be used instead.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29654](https://jira.nuxeo.com/browse/NXP-29654)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-6013](https://hyland-sync.atlassian.net/browse/NXP-6013)
 
 ### Remove Old JDBCClusterInvalidator for VCS
 
@@ -1216,9 +1216,9 @@ The unused class JDBCClusterInvalidator has been removed.
 
 The configuration property `repository.clustering.delay` is not used anymore, and in the &lt;repository&gt; extension point, the &lt;clustering&gt; part doesn't exist anymore.
 
-(Note that the &lt;clustering&gt; id= and enabled= attributes were removed from the &lt;repository&gt; extension point by [NXP-25499](https://jira.nuxeo.com/browse/NXP-25499).)
+(Note that the &lt;clustering&gt; id= and enabled= attributes were removed from the &lt;repository&gt; extension point by [NXP-10471](https://hyland-sync.atlassian.net/browse/NXP-10471).)
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-28891](https://jira.nuxeo.com/browse/NXP-28891)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-6038](https://hyland-sync.atlassian.net/browse/NXP-6038)
 
 ## Dependencies Upgrade Versions
 

@@ -18,7 +18,7 @@ tree_item_index: 99
 
 {{! multiexcerpt name='upgrade-9.1-reindex-warning'}}
 
-Reindex the full repository following [Rebuilding the repository index page]({{page page='search-setup'}}#rebuilding-the-repository-index), or using [Nuxeo Dev Tools Extension]({{page page='nuxeo-dev-tools-extension'}}). See [NXP-21279](https://jira.nuxeo.com/browse/NXP-21279).
+Reindex the full repository following [Rebuilding the repository index page]({{page page='search-setup'}}#rebuilding-the-repository-index), or using [Nuxeo Dev Tools Extension]({{page page='nuxeo-dev-tools-extension'}}). See [NXP-27141](https://hyland-sync.atlassian.net/browse/NXP-27141).
 
 {{! /multiexcerpt}}
 
@@ -27,7 +27,7 @@ Reindex the full repository following [Rebuilding the repository index page]({{p
 #### Requirements
 
 {{! multiexcerpt name='upgrade-9.1-installation-requirements'}}
-- **MySQL** >= 5.6.4 is required. See [NXP-21338](https://jira.nuxeo.com/browse/NXP-21338)
+- **MySQL** >= 5.6.4 is required. See [NXP-11134](https://hyland-sync.atlassian.net/browse/NXP-11134)
 {{! /multiexcerpt}}
 
 #### Parameters to Update
@@ -43,7 +43,7 @@ Reindex the full repository following [Rebuilding the repository index page]({{p
 <tr>
 <td colspan="1">`org.nuxeo.cmis.proxies`</td>
 <td colspan="1">New Default Value to `true`</td>
-<td colspan="1">[NXP-21828](https://jira.nuxeo.com/browse/NXP-21828)</td>
+<td colspan="1">[NXP-11058](https://hyland-sync.atlassian.net/browse/NXP-11058)</td>
 </tr>
 </tbody>
 </table>
@@ -61,7 +61,7 @@ Make sure your Nuxeo Studio project depends on the **Nuxeo JSF UI** target packa
 
 {{! multiexcerpt name='upgrade-9.1-code.scripts-backward-compat'}}
 
-Backward Compatibility was broken for 9.1 ([NXP-21508](https://jira.nuxeo.com/browse/NXP-21508)): parameters are no longer extracted from the context of the `params` object when calling the scripting operation. You have to explicitly set each parameter in the operation definition. Follow [NXP-22190](https://jira.nuxeo.com/browse/NXP-22190) for resolution.
+Backward Compatibility was broken for 9.1 ([NXP-15098](https://hyland-sync.atlassian.net/browse/NXP-15098)): parameters are no longer extracted from the context of the `params` object when calling the scripting operation. You have to explicitly set each parameter in the operation definition. Follow [NXP-15051](https://hyland-sync.atlassian.net/browse/NXP-15051) for resolution.
 
 Started from 9.2: you can set the parameter `nuxeo.automation.scripting.inline-context-in-params` to `true` in order to get back compatibility with scripts created before 9.1.
 
@@ -71,13 +71,13 @@ Started from 9.2: you can set the parameter `nuxeo.automation.scripting.inline-c
 
 {{! multiexcerpt name='upgrade-9.1-code.defaultValue'}}
 
-- Setting a property value to `null` now always sets it to the default value if a default value is configured for the schema field. See [NXP-19466](https://jira.nuxeo.com/browse/NXP-19466).
+- Setting a property value to `null` now always sets it to the default value if a default value is configured for the schema field. See [NXP-27601](https://hyland-sync.atlassian.net/browse/NXP-27601).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.1-code.platform.el'}}
 
-- Expression Language artifact has been renamed from `org.nuxeo.ecm.platform:nuxeo-platform-el` to `org.nuxeo.ecm.core:nuxeo-core-el`. See [NXP-21713](https://jira.nuxeo.com/browse/NXP-21713).
+- Expression Language artifact has been renamed from `org.nuxeo.ecm.platform:nuxeo-platform-el` to `org.nuxeo.ecm.core:nuxeo-core-el`. See [NXP-2018](https://hyland-sync.atlassian.net/browse/NXP-2018).
 
 {{! /multiexcerpt}}
 
@@ -92,7 +92,7 @@ Started from 9.2: you can set the parameter `nuxeo.automation.scripting.inline-c
       <scope>test</scope>
     <dependency>
     ```
-See [NXP-21186](https://jira.nuxeo.com/browse/NXP-21186).
+See [NXP-27173](https://hyland-sync.atlassian.net/browse/NXP-27173).
 
 {{! /multiexcerpt}}
 
@@ -101,19 +101,19 @@ See [NXP-21186](https://jira.nuxeo.com/browse/NXP-21186).
 {{! multiexcerpt name='upgrade-9.1-operation.Server.CreateUser'}}
 
 - Operations `Services.CreateUser` and `Services.QueryUsers` are now part of the base platform. They have been renamed into `User.CreateOrUpdate` and `User.Query`.<br/>
-Aliases with old names have been kept for compatibility. See [NXP-21962](https://jira.nuxeo.com/browse/NXP-21962)
+Aliases with old names have been kept for compatibility. See [NXP-6289](https://hyland-sync.atlassian.net/browse/NXP-6289)
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.1-operation.Tag.Suggestion'}}
 
-- `Tag.Suggestion` operation no longer requires JSF; You have to pass the target document using the new parameter `document`. See [NXP-21717](https://jira.nuxeo.com/browse/NXP-21717).
+- `Tag.Suggestion` operation no longer requires JSF; You have to pass the target document using the new parameter `document`. See [NXP-26991](https://hyland-sync.atlassian.net/browse/NXP-26991).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.1-operation.addPermission'}}
 
-- `Document.AddPermission` operation: The existence of the input user name or group name is now checked before adding a permission. See [NXP-21559](https://jira.nuxeo.com/browse/NXP-21559).
+- `Document.AddPermission` operation: The existence of the input user name or group name is now checked before adding a permission. See [NXP-27037](https://hyland-sync.atlassian.net/browse/NXP-27037).
 
 {{! /multiexcerpt}}
 
@@ -127,7 +127,7 @@ Aliases with old names have been kept for compatibility. See [NXP-21962](https:/
 Documents exports made before 9.1 won’t be importable starting from 9.1.
 {{/callout}}
 
-To fix exports, manually edit the ZIP file (prior to 9.1) by removing `<common:size>` and `<file:filename>` elements from the files `document.xml`. See [NXP-21025](https://jira.nuxeo.com/browse/NXP-21025).
+To fix exports, manually edit the ZIP file (prior to 9.1) by removing `<common:size>` and `<file:filename>` elements from the files `document.xml`. See [NXP-6311](https://hyland-sync.atlassian.net/browse/NXP-6311).
 
 {{! /multiexcerpt}}
 
@@ -140,7 +140,7 @@ Any usage of `ScopedMap` or `ScopeType` is deprecated and will be removed in the
 - Instead of `ScopedMap`, use `Map<String, Serializable>`.
 - Instead of `ScopeType` in `getContextData` and `putContextData`, use equivalent methods without a scope.
 
-See [NXP-21570](https://jira.nuxeo.com/browse/NXP-21570).
+See [NXP-6299](https://hyland-sync.atlassian.net/browse/NXP-6299).
 
 {{! /multiexcerpt}}
 
@@ -154,7 +154,7 @@ Removed:
 - `LoginScreenHelper#getURLForMobileApplication(HttpServletRequest request)`
 - `LoginScreenHelper#getURLForMobileApplication(String baseURL, String requestedURL)`
 
-Use `org.nuxeo.ecm.platform.web.common.MobileBannerHelper` instead. See [NXP-21679](https://jira.nuxeo.com/browse/NXP-21679).
+Use `org.nuxeo.ecm.platform.web.common.MobileBannerHelper` instead. See [NXP-4377](https://hyland-sync.atlassian.net/browse/NXP-4377).
 
 {{! /multiexcerpt}}
 
@@ -174,7 +174,7 @@ Deprecated:
 - `FileManagerService#defaultCreateFolder(CoreSession documentManager, String fullname, String path)`
 - `FileManagerService#defaultCreateFolder(CoreSession documentManager, String fullname, String path, String containerTypeName, boolean checkAllowedSubTypes)`
 
-See [NXP-21853](https://jira.nuxeo.com/browse/NXP-21853).
+See [NXP-11053](https://hyland-sync.atlassian.net/browse/NXP-11053).
 
 {{! /multiexcerpt}}
 
@@ -190,7 +190,7 @@ Deprecated:
 
 - `BlobDispatcher#getBlobProvider(Document doc, Blob blob)`
 
-See [NXP-21891](https://jira.nuxeo.com/browse/NXP-21891).
+See [NXP-11049](https://hyland-sync.atlassian.net/browse/NXP-11049).
 
 {{! /multiexcerpt}}
 
@@ -243,7 +243,7 @@ Deprecated:
 - `FolderItem#createFolder(String parentId, String name, Principal principal)`
 - `FolderItem#createFile(String parentId, Blob blob, Principal principal)`
 
-See [NXP-21854](https://jira.nuxeo.com/browse/NXP-21854).
+See [NXP-17362](https://hyland-sync.atlassian.net/browse/NXP-17362).
 
 {{! /multiexcerpt}}
 
@@ -261,13 +261,13 @@ To re-activate the old behavior:
 </extension>
 ```
 
-See [NXP-21676](https://jira.nuxeo.com/browse/NXP-21676).
+See [NXP-26998](https://hyland-sync.atlassian.net/browse/NXP-26998).
 
 {{! /multiexcerpt}}
 
 ### Complementary Information
 
-- [Upgrade notes for 9.1](https://jira.nuxeo.com/issues/?jql=project%20in%20%28NXP%29%20AND%20resolution%20%3D%20Fixed%20AND%20fixVersion%20IN%20%28%229.1%22%20%29%20AND%20%28%22Impact%20type%22%20%3D%20%22API%20change%22%20OR%20%22Upgrade%20notes%22%20is%20not%20EMPTY%29%20ORDER%20BY%20component%20DESC%2C%20key%20DESC)
+- [Upgrade notes for 9.1](https://hyland-sync.atlassian.net/issues?jql=project+%3D+NXP+AND+%22text+fix+version%5Bshort+text%5D%22+%7E+%22%5C%229.1%5C%22%22)
 - [Release notes for 9.1]({{page version='' space='nxdoc' page='nuxeo-server-release-notes'}})
 
 ## From 9.1 to 9.2
@@ -278,7 +278,7 @@ See [NXP-21676](https://jira.nuxeo.com/browse/NXP-21676).
 
 {{! multiexcerpt name='upgrade-9.2-drop-change-token'}}
 <!-- This paragraph is specific to the upgrade from 9.1 to 9.2. Do not report on page Upgrade from LTS 2016 to latest Fast Track.-->
-With VCS, delete the column `hierarchy.changetoken` so that it is regenerated with the correct type. For instance: `ALTER TABLE hierarchy DROP COLUMN changetoken`. See [NXP-22259](https://jira.nuxeo.com/browse/NXP-22259).
+With VCS, delete the column `hierarchy.changetoken` so that it is regenerated with the correct type. For instance: `ALTER TABLE hierarchy DROP COLUMN changetoken`. See [NXP-4346](https://hyland-sync.atlassian.net/browse/NXP-4346).
 
 {{! /multiexcerpt}}
 
@@ -297,17 +297,17 @@ With VCS, delete the column `hierarchy.changetoken` so that it is regenerated wi
 <tr>
 <td colspan="1">`org.nuxeo.runtime.reload_strategy`</td>
 <td colspan="1">Default Value to `restart`</td>
-<td colspan="1">[NXP-19326](https://jira.nuxeo.com/browse/NXP-19326)</td>
+<td colspan="1">[NXP-417](https://hyland-sync.atlassian.net/browse/NXP-417)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.automation.scripting.inline-context-in-params`</td>
 <td colspan="1">Default Value to `false`</td>
-<td colspan="1">[NXP-22190](https://jira.nuxeo.com/browse/NXP-22190)</td>
+<td colspan="1">[NXP-15051](https://hyland-sync.atlassian.net/browse/NXP-15051)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.automation.allowVirtualUser`</td>
 <td colspan="1">Default Value to `false`</td>
-<td colspan="1">[NXP-21889](https://jira.nuxeo.com/browse/NXP-21889)</td>
+<td colspan="1">[NXP-15086](https://hyland-sync.atlassian.net/browse/NXP-15086)</td>
 </tr>
 </tbody>
 </table>
@@ -339,11 +339,11 @@ nuxeo.templates=default,sql
 
 {{! multiexcerpt name='upgrade-9.2-new.directories.mongodb'}}
 
-Directories are now stored in MongoDB when enabling the `mongodb` template. You don't need to install the addon [Nuxeo MongoDB Audit and Directories](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxeo-mongodb-ext) anymore, which is only needed for Audit now. See [NXP-21582](https://jira.nuxeo.com/browse/NXP-21582).
+Directories are now stored in MongoDB when enabling the `mongodb` template. You don't need to install the addon [Nuxeo MongoDB Audit and Directories](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxeo-mongodb-ext) anymore, which is only needed for Audit now. See [NXP-2048](https://hyland-sync.atlassian.net/browse/NXP-2048).
 
 **Migrating your directories to MongoDB**
 
-To migrate your custom directories to MongoDB, enable the `mongodb` template and use the extension point [`org.nuxeo.ecm.directory.GenericDirectory`](http://explorer.nuxeo.com/nuxeo/site/distribution/latest/viewExtensionPoint/org.nuxeo.ecm.directory.GenericDirectory--directories) instead of [`org.nuxeo.ecm.directory.sql.SQLDirectoryFactory`](http://explorer.nuxeo.com/nuxeo/site/distribution/Nuxeo%20Platform-9.2/viewExtensionPoint/org.nuxeo.ecm.directory.sql.SQLDirectoryFactory--directories). See [NXP-19175](https://jira.nuxeo.com/browse/NXP-19175).
+To migrate your custom directories to MongoDB, enable the `mongodb` template and use the extension point [`org.nuxeo.ecm.directory.GenericDirectory`](http://explorer.nuxeo.com/nuxeo/site/distribution/latest/viewExtensionPoint/org.nuxeo.ecm.directory.GenericDirectory--directories) instead of [`org.nuxeo.ecm.directory.sql.SQLDirectoryFactory`](http://explorer.nuxeo.com/nuxeo/site/distribution/Nuxeo%20Platform-9.2/viewExtensionPoint/org.nuxeo.ecm.directory.sql.SQLDirectoryFactory--directories). See [NXP-4537](https://hyland-sync.atlassian.net/browse/NXP-4537).
 
 **Using MongoDB with SQL directories**
 
@@ -357,19 +357,19 @@ If you want to keep your custom SQL directories, contribute them to the extensio
 
 {{! multiexcerpt name='upgrade-9.2-code.blobinfo'}}
 
-- Class `org.nuxeo.ecm.core.blob.BlobManager.BlobInfo` moved to `org.nuxeo.ecm.core.blob.BlobInfo`. See [NXP-22217](https://jira.nuxeo.com/browse/NXP-22217).
+- Class `org.nuxeo.ecm.core.blob.BlobManager.BlobInfo` moved to `org.nuxeo.ecm.core.blob.BlobInfo`. See [NXP-1941](https://hyland-sync.atlassian.net/browse/NXP-1941).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.2-code.nuxeoctl.register.trial'}}
 
-- In `nuxeoctl`, the `register-trial` command reads parameters: `./nuxectl register-trial [<firstname> <lastname> <email> <company> <project>]`. See [NXP-22550](https://jira.nuxeo.com/browse/NXP-22550).
+- In `nuxeoctl`, the `register-trial` command reads parameters: `./nuxectl register-trial [<firstname> <lastname> <email> <company> <project>]`. See [NXP-1892](https://hyland-sync.atlassian.net/browse/NXP-1892).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.2-code.oauth'}}
 
-- During OAuth2 challenge (as identity provider), parameters `state` and `redirect_uri` are now mandatory for security reason. See [NXP-22183](https://jira.nuxeo.com/browse/NXP-22183) and [NXP-22186](https://jira.nuxeo.com/browse/NXP-22186).
+- During OAuth2 challenge (as identity provider), parameters `state` and `redirect_uri` are now mandatory for security reason. See [NXP-11002](https://hyland-sync.atlassian.net/browse/NXP-11002) and [NXP-11000](https://hyland-sync.atlassian.net/browse/NXP-11000).
 
 {{! /multiexcerpt}}
 
@@ -379,7 +379,7 @@ If you want to keep your custom SQL directories, contribute them to the extensio
 
 {{! multiexcerpt name='upgrade-9.2-deprecated.oauth2'}}
 
-- Constructor `OAuth2Client(String name, String id, String secret)` is deprecated. See [NXP-22183](https://jira.nuxeo.com/browse/NXP-22183).
+- Constructor `OAuth2Client(String name, String id, String secret)` is deprecated. See [NXP-11002](https://hyland-sync.atlassian.net/browse/NXP-11002).
 
 {{! /multiexcerpt}}
 
@@ -389,13 +389,13 @@ If you want to keep your custom SQL directories, contribute them to the extensio
 
 {{! multiexcerpt name='upgrade-9.2-addons.segmentio'}}
 
-Nuxeo Segment.io plugin is now aligned on `com.github.segmentio:analytics:1.0.7`, thus it has received a big update and breaks backward compatibility. See [NXP-22462](https://jira.nuxeo.com/browse/NXP-22462) and [NXP-22212](https://jira.nuxeo.com/browse/NXP-22212).
+Nuxeo Segment.io plugin is now aligned on `com.github.segmentio:analytics:1.0.7`, thus it has received a big update and breaks backward compatibility. See [NXP-26766](https://hyland-sync.atlassian.net/browse/NXP-26766) and [NXP-10991](https://hyland-sync.atlassian.net/browse/NXP-10991).
 
 {{! /multiexcerpt}}
 
 ### Complementary Information
 
-- [Upgrade notes for 9.2](https://jira.nuxeo.com/issues/?jql=project%20in%20%28NXP%29%20AND%20resolution%20%3D%20Fixed%20AND%20fixVersion%20IN%20%28%229.2%22%20%29%20AND%20%28%22Impact%20type%22%20%3D%20%22API%20change%22%20OR%20%22Upgrade%20notes%22%20is%20not%20EMPTY%29%20ORDER%20BY%20component%20DESC%2C%20key%20DESC)
+- [Upgrade notes for 9.2](https://hyland-sync.atlassian.net/issues?jql=project+%3D+NXP+AND+%22text+fix+version%5Bshort+text%5D%22+%7E+%22%5C%229.2%5C%22%22)
 - [Release notes for 9.2]({{page version='' space='nxdoc' page='nuxeo-server-release-notes'}})
 
 ## From 9.2 to 9.3
@@ -423,17 +423,17 @@ Nuxeo Segment.io plugin is now aligned on `com.github.segmentio:analytics:1.0.7`
 <tr>
 <td colspan="1">`nuxeo.server.tomcat_error.show_report`</td>
 <td colspan="1">Default Value to `false`</td>
-<td colspan="1">[NXP-22592](https://jira.nuxeo.com/browse/NXP-22592)</td>
+<td colspan="1">[NXP-22592 (Internal)](https://hyland.atlassian.net/browse/NXP-22592)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.server.tomcat_error.show_report_info`</td>
 <td colspan="1">Default Value to `false`</td>
-<td colspan="1">[NXP-22592](https://jira.nuxeo.com/browse/NXP-22592)</td>
+<td colspan="1">[NXP-22592 (Internal)](https://hyland.atlassian.net/browse/NXP-22592)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.faceted.tag.service.enabled`</td>
 <td colspan="1">Default Value to `false`</td>
-<td colspan="1">[NXP-21651](https://jira.nuxeo.com/browse/NXP-21651)</td>
+<td colspan="1">[NXP-4379](https://hyland-sync.atlassian.net/browse/NXP-4379)</td>
 </tr>
 </tbody>
 </table>
@@ -452,12 +452,12 @@ Nuxeo Segment.io plugin is now aligned on `com.github.segmentio:analytics:1.0.7`
 <tr>
 <td colspan="1">`nuxeo.works.total.default.scheduled.count`</td>
 <td colspan="1">Renamed to `nuxeo.works.total.default.scheduled`</td>
-<td colspan="1">[NXP-22996](https://jira.nuxeo.com/browse/NXP-22996)</td>
+<td colspan="1">[NXP-10835](https://hyland-sync.atlassian.net/browse/NXP-10835)</td>
 </tr>
 <tr>
 <td colspan="1">`org.nuxeo.runtime.reload_strategy`</td>
 <td colspan="1">Default value to `standby`<br/>`unstash` was removed</td>
-<td colspan="1">[NXP-22546](https://jira.nuxeo.com/browse/NXP-22546)</td>
+<td colspan="1">[NXP-10937](https://hyland-sync.atlassian.net/browse/NXP-10937)</td>
 </tr>
 </tbody>
 </table>
@@ -589,25 +589,25 @@ To migrate tags to the new storage model:
 
 {{! multiexcerpt name='upgrade-9.3-behavior.WebException'}}
 
-- A new `statusCode` field has been added to `NuxeoException` to specify which HTTP code should be returned in case the exception is thrown, default to `500`. See [NXP-21776](https://jira.nuxeo.com/browse/NXP-21776).
+- A new `statusCode` field has been added to `NuxeoException` to specify which HTTP code should be returned in case the exception is thrown, default to `500`. See [NXP-11066](https://hyland-sync.atlassian.net/browse/NXP-11066).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.3-behavior.PageProvider'}}
 
-- New `org.nuxeo.ecm.platform.query.api.PageProvider#getResultsCountLimit` method to access the limit of number of results beyond which the page provider may not be able to compute the result count. See [NXP-23202](https://jira.nuxeo.com/browse/NXP-23202).
+- New `org.nuxeo.ecm.platform.query.api.PageProvider#getResultsCountLimit` method to access the limit of number of results beyond which the page provider may not be able to compute the result count. See [NXP-10793](https://hyland-sync.atlassian.net/browse/NXP-10793).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.3-behavior.complexlist'}}
 
-- Setting the value of a complex property now overwrites any previous values, and does not do a partial update anymore. See [NXP-19261](https://jira.nuxeo.com/browse/NXP-19261).
+- Setting the value of a complex property now overwrites any previous values, and does not do a partial update anymore. See [NXP-17617](https://hyland-sync.atlassian.net/browse/NXP-17617).
 
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-9.3-behavior.NuxeoGroupImpl'}}
 
-- `NuxeoGroupImpl` class has been moved to `org.nuxeo.ecm.platform.usermanager` package. The code relying on it must be updated. See [NXP-20619](https://jira.nuxeo.com/browse/NXP-20619).
+- `NuxeoGroupImpl` class has been moved to `org.nuxeo.ecm.platform.usermanager` package. The code relying on it must be updated. See [NXP-11240](https://hyland-sync.atlassian.net/browse/NXP-11240).
 
 {{! /multiexcerpt}}
 
@@ -616,7 +616,7 @@ To migrate tags to the new storage model:
 
 {{! multiexcerpt name='upgrade-9.3-operations.facets'}}
 
-- Operations `Document.CopySchema`, `Document.AddFacet` and `Document.RemoveFacet` have a new parameter `save` to force a session save or not. See [NXP-22912](https://jira.nuxeo.com/browse/NXP-22912).
+- Operations `Document.CopySchema`, `Document.AddFacet` and `Document.RemoveFacet` have a new parameter `save` to force a session save or not. See [NXP-10855](https://hyland-sync.atlassian.net/browse/NXP-10855).
 
 {{! /multiexcerpt}}
 
@@ -626,7 +626,7 @@ To migrate tags to the new storage model:
 
 {{! multiexcerpt name='upgrade-9.3-deprecated.groupentity'}}
 
-The `groupname` and `grouplabel` properties at the root are deprecated. `id` property must be used instead of `groupname`. Both are now part of the `properties` field with all others group schema properties. See [NXP-22542](https://jira.nuxeo.com/browse/NXP-22542).
+The `groupname` and `grouplabel` properties at the root are deprecated. `id` property must be used instead of `groupname`. Both are now part of the `properties` field with all others group schema properties. See [NXP-26755](https://hyland-sync.atlassian.net/browse/NXP-26755).
 
 {{! /multiexcerpt}}
 
@@ -634,7 +634,7 @@ The `groupname` and `grouplabel` properties at the root are deprecated. `id` pro
 
 {{! multiexcerpt name='upgrade-9.3-deprecated.nuxeoctltrial'}}
 
-The command `nuxeoctl register-trial` has been deprecated. See [NXP-23122](https://jira.nuxeo.com/browse/NXP-23122).
+The command `nuxeoctl register-trial` has been deprecated. See [NXP-6260](https://hyland-sync.atlassian.net/browse/NXP-6260).
 
 {{! /multiexcerpt}}
 
@@ -642,13 +642,13 @@ The command `nuxeoctl register-trial` has been deprecated. See [NXP-23122](https
 
 {{! multiexcerpt name='upgrade-9.3-deprecated.WebException'}}
 
-`WebException` (and most subclasses) has been deprecated, `NuxeoException` (and subclasses) are now the exceptions to be thrown. See [NXP-21776](https://jira.nuxeo.com/browse/NXP-21776).
+`WebException` (and most subclasses) has been deprecated, `NuxeoException` (and subclasses) are now the exceptions to be thrown. See [NXP-11066](https://hyland-sync.atlassian.net/browse/NXP-11066).
 
 {{! /multiexcerpt}}
 
 ### Complementary Information
 
-- [Upgrade notes for 9.3](https://jira.nuxeo.com/issues/?jql=project%20in%20%28NXP%29%20AND%20resolution%20%3D%20Fixed%20AND%20fixVersion%20IN%20%28%229.3%22%20%29%20AND%20%28%22Impact%20type%22%20%3D%20%22API%20change%22%20OR%20%22Upgrade%20notes%22%20is%20not%20EMPTY%29%20ORDER%20BY%20component%20DESC%2C%20key%20DESC)
+- [Upgrade notes for 9.3](https://hyland-sync.atlassian.net/issues?jql=project+%3D+NXP+AND+%22text+fix+version%5Bshort+text%5D%22+%7E+%22%5C%229.3%5C%22%22)
 - [Release notes for 9.3]({{page version='' space='nxdoc' page='nuxeo-server-release-notes'}})
 
 {{! /multiexcerpt}}
@@ -672,12 +672,12 @@ The command `nuxeoctl register-trial` has been deprecated. See [NXP-23122](https
 <tr>
 <td colspan="1">`nuxeo.core.readacl.async.enabled`</td>
 <td colspan="1">Default value to `true`</td>
-<td colspan="1">[NXP-23788](https://jira.nuxeo.com/browse/NXP-23788)</td>
+<td colspan="1">[NXP-14897](https://hyland-sync.atlassian.net/browse/NXP-14897)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.core.readacl.async.threshold`</td>
 <td colspan="1">Default value to `500`</td>
-<td colspan="1">[NXP-23788](https://jira.nuxeo.com/browse/NXP-23788)</td>
+<td colspan="1">[NXP-14897](https://hyland-sync.atlassian.net/browse/NXP-14897)</td>
 </tr>
 </tbody>
 </table>
@@ -689,13 +689,13 @@ The command `nuxeoctl register-trial` has been deprecated. See [NXP-23122](https
 
 {{! multiexcerpt name='upgrade-lts-2017-addons.deprecated.mqueues'}}
 
-The `nuxeo-mqueues` addon is replaced by `nuxeo-stream`. See [NXP-23854](https://jira.nuxeo.com/browse/NXP-23854).
+The `nuxeo-mqueues` addon is replaced by `nuxeo-stream`. See [NXP-1750](https://hyland-sync.atlassian.net/browse/NXP-1750).
 
 {{! /multiexcerpt}}
 
 ### Complementary Information
 
-- [Upgrade notes for LTS 2017](https://jira.nuxeo.com/issues/?jql=project%20in%20%28NXP%29%20AND%20resolution%20%3D%20Fixed%20AND%20fixVersion%20IN%20%28%229.10%22%29%20AND%20%28%22Impact%20type%22%20%3D%20%22API%20change%22%20OR%20%22Upgrade%20notes%22%20is%20not%20EMPTY%29%20ORDER%20BY%20component%20DESC%2C%20key%20DESC)
+- [Upgrade notes for LTS 2017](https://hyland-sync.atlassian.net/issues?jql=project+%3D+NXP+AND+%22text+fix+version%5Bshort+text%5D%22+%7E+%22%5C%229.10%5C%22%22)
 - [Release notes for LTS 2017]({{page version='' space='nxdoc' page='nuxeo-server-release-notes'}})
 
 {{! /multiexcerpt}}

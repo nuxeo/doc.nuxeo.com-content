@@ -66,7 +66,7 @@ Perform CRUD operations on Nuxeo resources in REST style. The following resource
           `/nuxeo/api/v1/config/facets/{facet}`
         </td>
         <td class="small-6">
-          Remote introspection of the repository structure, automated form generation, etc. See [ticket NXP-14114](https://jira.nuxeo.com/browse/NXP-14114) for more information.
+          Remote introspection of the repository structure, automated form generation, etc. See [ticket NXP-13124](https://hyland-sync.atlassian.net/browse/NXP-13124) for more information.
         </td>
       </tr>
       <tr>

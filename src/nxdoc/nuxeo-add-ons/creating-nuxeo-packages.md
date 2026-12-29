@@ -331,10 +331,10 @@ See [Package Manifest]({{page page='package-manifest'}}) for more details on the
 
     {{#> callout type='warning' }}
 
-    Forms, which are base on the `ParametrizedCopy` command, are more or less deprecated since they currently work only under the following conditions ([NXP-14777](https://jira.nuxeo.com/browse/NXP-14777)):
+    Forms, which are base on the `ParametrizedCopy` command, are more or less deprecated since they currently work only under the following conditions ([NXP-12305](https://hyland-sync.atlassian.net/browse/NXP-12305)):
 
     *   not under Windows,
-    *   the package is hotreloadable ([NXP-8241](https://jira.nuxeo.com/browse/NXP-8241)),
+    *   the package is hotreloadable ([NXP-22582](https://hyland-sync.atlassian.net/browse/NXP-22582)),
     *   DEV mode is activated.
 
     Instead, you should use [a custom configuration template]({{page page='configuration-templates'}}) deployed and activated by the package, then configured by the server administrator from `nuxeo.conf`.

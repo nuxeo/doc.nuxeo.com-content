@@ -1014,7 +1014,7 @@ Defines the folder where binaries are stored. Useful when using clustering or to
 
 #### `nuxeo.binarystores.root`
 
-Defines the root folder where all binaries are stored. Useful when using clustering or to change the location of binaries to another location (See [NXP-27109](https://jira.nuxeo.com/browse/NXP-27109) for more details).
+Defines the root folder where all binaries are stored. Useful when using clustering or to change the location of binaries to another location (See [NXP-10202](https://hyland-sync.atlassian.net/browse/NXP-10202) for more details).
 
 #### `nuxeo.cluster.enabled`
 

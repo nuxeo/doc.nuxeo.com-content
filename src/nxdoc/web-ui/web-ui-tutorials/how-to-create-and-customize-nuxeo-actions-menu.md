@@ -113,7 +113,7 @@ For example, to add some padding to each item in the dropdown, we can do:
 
 ## Customizing Number of Actions in Action Menu
 
-Following [NXP-25146](https://jira.nuxeo.com/browse/NXP-25146), the max-width of these three menus can be customized in your themes with three css variables:
+Following [NXP-10547](https://hyland-sync.atlassian.net/browse/NXP-10547), the max-width of these three menus can be customized in your themes with three css variables:
 
 - `--nuxeo-browser-actions-menu-max-width`: for the document actions menu
 - `--nuxeo-results-selection-actions-menu-max-width`: for the result selection actions menu

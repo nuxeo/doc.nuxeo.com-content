@@ -82,7 +82,7 @@ history:
 ---
 {{#> callout type='info' }}
 
-This page is a work in progress. See [NXDOC-229](https://jira.nuxeo.com/browse/NXDOC-229) for details.
+This page is a work in progress. See [NXDOC-2448](https://hyland-sync.atlassian.net/browse/NXDOC-2448) for details.
 
 {{/callout}}
 

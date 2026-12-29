@@ -477,7 +477,7 @@ The `<select-clause>` is a comma-separated list of `<property>`, or `<aggregate>
 
 A `<property>` is a Nuxeo document property name, for instance `dc:modified` , or a special properties, for instance `ecm:uuid` (see below).
 
-An `<aggregate>` is of the form `<agg-function>` ( `_<property>_` ) (available since Nuxeo 5.9.2, see [NXP-13708](https://jira.nuxeo.com/browse/NXP-13708)).
+An `<aggregate>` is of the form `<agg-function>` ( `_<property>_` ) (available since Nuxeo 5.9.2, see [NXP-4830](https://hyland-sync.atlassian.net/browse/NXP-4830)).
 
 An `<agg-function>` can be:
 
@@ -612,7 +612,7 @@ SELECT * FROM Document WHERE dc:subjects/* IS NULL
 
 ## {{> anchor 'reference'}} Complex Properties
 
-You can refer to complex properties in NXQL, after the `SELECT`, in the `WHERE` clause, and in the `ORDER BY` clause (cf [NXP-4464](https://jira.nuxeo.com/browse/NXP-4464)).
+You can refer to complex properties in NXQL, after the `SELECT`, in the `WHERE` clause, and in the `ORDER BY` clause (cf [NXP-5298](https://hyland-sync.atlassian.net/browse/NXP-5298)).
 
 A complex property is a property of a schema containing `<xs:simpleType>` lists, or `<xs:complexType>` sub-elements or sequences of them.
 
@@ -975,9 +975,9 @@ When an NXQL query is processed by a [SearchService PageProvider]({{page page='h
     Note that the match any `/*` is supported.
 
 *   Canonical name for complex properties without prefix are not supported.
-    You need to write `file:content/name` and not just `content/name`. See [NXP-15426](https://jira.nuxeo.com/browse/NXP-15426) for more information.
+    You need to write `file:content/name` and not just `content/name`. See [NXP-20391](https://hyland-sync.atlassian.net/browse/NXP-20391) for more information.
 *   When using `query`, `queryAndFetch` or `queryAndAggregate` the select clause is limited to scalar properties: There is no support of NXQL aggregate like: `DISTINCT`, `COUNT`, `AVERAGE`, `MAX`, `MIN`, or operators like: `+ - / *`.
-*   Custom securityPolicy expressible in NXQL is taken in account since [NXP-17371](https://jira.nuxeo.com/browse/NXP-17371), if the securityPolicy is not expressible in NXQL then total count or aggregates counts can be wrong.
+*   Custom securityPolicy expressible in NXQL is taken in account since [NXP-19667](https://hyland-sync.atlassian.net/browse/NXP-19667), if the securityPolicy is not expressible in NXQL then total count or aggregates counts can be wrong.
 *   `ecm:acl` and `ecm:tag` queries are not supported.
 
 ### Required OpenSearch/Elasticsearch Configuration

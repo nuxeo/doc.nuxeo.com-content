@@ -72,7 +72,7 @@ By setting the `nuxeo.routing.cleanup.workflow.instances.orphan` [nuxeo.conf pro
 A new management rest API endpoint is also available to perform a workflow garbage collection on demand. See the [workflows endpoint documentation](https://doc.nuxeo.com/rest-api/1/workflows-endpoint). Reasons to use it include:
 - You disabled the automatic workflow cleanup using configuration in order to build reports or gather data on your workflows
 - You did not enable the `nuxeo.routing.cleanup.workflow.instances.orphan` [nuxeo.conf property]({{page page='configuration-parameters-index-nuxeoconf'}}) yet
-- Before LTS 2021 HF35, workflows were not cleaned up in some [specific scenarios](https://jira.nuxeo.com/browse/NXP-31659)
+- Before LTS 2021 HF35, workflows were not cleaned up in some [specific scenarios](https://hyland-sync.atlassian.net/browse/NXP-16103)
 
 ### Cleaning Up Audit Logs
 

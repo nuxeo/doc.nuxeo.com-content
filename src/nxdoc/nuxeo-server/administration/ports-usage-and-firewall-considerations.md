@@ -110,7 +110,7 @@ Refer to [mod_proxy](http://httpd.apache.org/docs/2.2/mod/mod_proxy.html) docume
 
 ### Firewall Between the Nuxeo Platform and the Database
 
-Database pool can try to reconnect on invalid connection ([NXP-7528](https://jira.nuxeo.com/browse/NXP-7528)) but it is better to enable the keep alive on your database. For instance using PostgreSQL, this can be achieved with the following options:
+Database pool can try to reconnect on invalid connection ([NXP-22791](https://hyland-sync.atlassian.net/browse/NXP-22791)) but it is better to enable the keep alive on your database. For instance using PostgreSQL, this can be achieved with the following options:
 
 <div class="table-scroll"><table class="hover"><tbody><tr><th colspan="1">Option</th><th colspan="1">Value</th><th colspan="1">Description</th></tr><tr><td colspan="1">
 

@@ -176,7 +176,7 @@ When Nuxeo has to hard-delete lots of documents, many rows in many tables, thems
 
 To activate soft-delete, you should change the repository configuration to add `<softDelete enabled="true" />`. See [Configuration Templates]({{page page='configuration-templates'}}) for more about updating the `default-repository-config.xml.nxftl` file.
 
-Please consult [NXP-11335](https://jira.nuxeo.com/browse/NXP-11335) for more details about soft-delete and the configuration of the periodic cleanup.
+Please consult [NXP-4935](https://hyland-sync.atlassian.net/browse/NXP-4935) for more details about soft-delete and the configuration of the periodic cleanup.
 {{/callout}}
 
 ### Hard-Delete

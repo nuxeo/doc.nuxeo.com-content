@@ -207,7 +207,7 @@ Annotations made on the main file are kept while the content is under cold stora
 ### Nuxeo Retention
 
 {{#> callout type='warning'}}
-Nuxeo Cold Storage and Nuxeo Retention currently have limited compatibility. If you intend to send content under retention to cold storage or to put content sent into cold storage under retention, it is recommended to start with the Nuxeo Retention addon and to wait for [NXP-31081](https://jira.nuxeo.com/browse/NXP-31081) in order to leverage cold storage.
+Nuxeo Cold Storage and Nuxeo Retention currently have limited compatibility. If you intend to send content under retention to cold storage or to put content sent into cold storage under retention, it is recommended to start with the Nuxeo Retention addon and to wait for [NXP-67](https://hyland-sync.atlassian.net/browse/NXP-67) in order to leverage cold storage.
 {{/callout}}
 
 #### Can I Send Content to Cold Storage after its Retention Period?
