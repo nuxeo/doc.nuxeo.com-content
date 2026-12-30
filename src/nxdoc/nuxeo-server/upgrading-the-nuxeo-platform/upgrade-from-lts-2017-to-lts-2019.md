@@ -34,16 +34,16 @@ If you had already upgraded to previous 10.x Fast Track versions, check out the 
 <tr>
 <td colspan="1">`nuxeo.server.hsts.enabled`</td>
 <td colspan="1">New Default Value to `false`</td>
-<td colspan="1">[NXP-24030](https://jira.nuxeo.com/browse/NXP-24030)</td>
+<td colspan="1">[NXP-10733](https://hyland-sync.atlassian.net/browse/NXP-10733)</td>
 </tr>
 <tr>
 <td colspan="1">`userResolverCreateIfNeeded`</td>
 <td colspan="1">Default value to `true`</td>
-<td colspan="1">[NXP-25062](https://jira.nuxeo.com/browse/NXP-25062)</td>
+<td colspan="1">[NXP-10567](https://hyland-sync.atlassian.net/browse/NXP-10567)</td>
 </tr>
 <td colspan="1">`userResolverUpdate`</td>
 <td colspan="1">Default value to `true`</td>
-<td colspan="1">[NXP-25062](https://jira.nuxeo.com/browse/NXP-25062)</td>
+<td colspan="1">[NXP-10567](https://hyland-sync.atlassian.net/browse/NXP-10567)</td>
 </tr>
 </tbody>
 </table>

@@ -260,7 +260,7 @@ More information on the page [Upgrade to JSF2]({{page space='nxdoc60' page='upgr
 
 #### Tooltip Library Change
 
-Tooltip library has been changed from jQuery tooltip to tipsy, see [NXP-13842](https://jira.nuxeo.com/browse/NXP-13842).
+Tooltip library has been changed from jQuery tooltip to tipsy, see [NXP-2992](https://hyland-sync.atlassian.net/browse/NXP-2992).
 
 If you were using this library, you should remove calls similar too:
 
@@ -300,7 +300,7 @@ If your directories, wether for vocabularies, users or groups, were already usin
 
 *   "Rest Contributors" have been renamed "Content Enrichers&rdquo;, and the extension points has been modified. See the [Content Enricher page]({{page space='nxdoc60' page='content-enricher'}}).
 *   The Nuxeo Platform now returns all the properties by default on the Rest API. if you want to limit the schemas you want to get client side, you should specify them explicitly using the `X-NXDocumentProperties` header.
-*   URL of the binary that is given in the &ldquo;data&rdquo; property of the JSON object has changed: see [https://jira.nuxeo.com/browse/NXP-13616](https://jira.nuxeo.com/browse/NXP-13616).
+*   URL of the binary that is given in the &ldquo;data&rdquo; property of the JSON object has changed: see [https://hyland-sync.atlassian.net/browse/NXP-3002](https://hyland-sync.atlassian.net/browse/NXP-3002).
 
 ## Noteworthy
 
@@ -314,13 +314,13 @@ org.nuxeo.cmis.joins=true
 
 ### Multi-Tenant
 
-If you use multi-tenant, you should pay attention to [https://jira.nuxeo.com/browse/NXP-13724](https://jira.nuxeo.com/browse/NXP-13724)
+If you use multi-tenant, you should pay attention to [https://hyland-sync.atlassian.net/browse/NXP-4828](https://hyland-sync.atlassian.net/browse/NXP-4828)
 
 ### Virtual Navigation
 
 <div>
 
-The Multi-navigation view that came with Virtual Navigation (to add new tabs beside the tree) has been moved to CAP. See [https://jira.nuxeo.com/browse/NXP-15242](https://jira.nuxeo.com/browse/NXP-15242) for details.
+The Multi-navigation view that came with Virtual Navigation (to add new tabs beside the tree) has been moved to CAP. See [https://hyland-sync.atlassian.net/browse/NXP-7248](https://hyland-sync.atlassian.net/browse/NXP-7248) for details.
 
 ## Fast Track Versions Upgrade Notes
 

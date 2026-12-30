@@ -175,17 +175,17 @@ Follow the [Installation instruction]({{page space='nxdoc' page='installation'}}
 
 ### Java 7 Required
 
-Since version 5.7.1, the Nuxeo Platform enforces the use of Java 7 because it's faster (better GC among other things) and because Java 6 is getting unsupported, see [NXP-11226](https://jira.nuxeo.com/browse/NXP-11226).
+Since version 5.7.1, the Nuxeo Platform enforces the use of Java 7 because it's faster (better GC among other things) and because Java 6 is getting unsupported, see [NXP-7666](https://hyland-sync.atlassian.net/browse/NXP-7666).
 
 ### Upgrade to Tomcat 7
 
-Since version 5.7.2, the Nuxeo Platform was upgraded to Tomcat 7\. Please follow the upgrade notes of [NXP-10071](https://jira.nuxeo.com/browse/NXP-10071).
+Since version 5.7.2, the Nuxeo Platform was upgraded to Tomcat 7\. Please follow the upgrade notes of [NXP-4993](https://hyland-sync.atlassian.net/browse/NXP-4993).
 
 ## Data migration
 
 ### Relations
 
-Since Nuxeo Platform 5.7.1 all the relations (including comments and publication relations, but excluding annotations) are stored by default in the VCS database. If you upgrade from a previous configuration (before 5.6) where you created relations, comments or publications, then these relation objects were stored using Jena. To keep using this configuration, please follow the upgrade notes of [NXP-10350](https://jira.nuxeo.com/browse/NXP-10350).
+Since Nuxeo Platform 5.7.1 all the relations (including comments and publication relations, but excluding annotations) are stored by default in the VCS database. If you upgrade from a previous configuration (before 5.6) where you created relations, comments or publications, then these relation objects were stored using Jena. To keep using this configuration, please follow the upgrade notes of [NXP-7750](https://hyland-sync.atlassian.net/browse/NXP-7750).
 
 ### Derby Storage Moved to H2
 
@@ -195,11 +195,11 @@ This also applies to vocabularies, annotations, activities, local configuration 
 
 ### SQL Server
 
-The column type for ID columns has been changed from VARCHAR to NVARCHAR, for efficiency reasons. All new tables will be created with NVARCHAR, but existing tables must be migrated. Please follow the upgrade notes of [NXP-10862](https://jira.nuxeo.com/browse/NXP-10862).
+The column type for ID columns has been changed from VARCHAR to NVARCHAR, for efficiency reasons. All new tables will be created with NVARCHAR, but existing tables must be migrated. Please follow the upgrade notes of [NXP-13019](https://hyland-sync.atlassian.net/browse/NXP-13019).
 
 ### Oracle
 
-The default path optimization has changed since [NXP-10210](https://jira.nuxeo.com/browse/NXP-10210): therefore you need to drop the ANCESTORS table. The data will be recomputed.
+The default path optimization has changed since [NXP-13309](https://hyland-sync.atlassian.net/browse/NXP-13309): therefore you need to drop the ANCESTORS table. The data will be recomputed.
 If a timeout occurs at startup, you'll have to recompute the data by hand with the procedure
 
 ```
@@ -211,13 +211,13 @@ BEGIN nx_init_ancestors; END;
 
 ### EL expressions in Action Filters
 
-From Nuxeo Platform 5.7.3, EL expressions in action filters are using a more generic context to allow better filtering expressions. Please follow the upgrade notes of [NXP-10566](https://jira.nuxeo.com/browse/NXP-10566).
+From Nuxeo Platform 5.7.3, EL expressions in action filters are using a more generic context to allow better filtering expressions. Please follow the upgrade notes of [NXP-13214](https://hyland-sync.atlassian.net/browse/NXP-13214).
 
 ### Document Context Used in Action Filters
 
-From Nuxeo Platform 5.8, the document used to evaluate action filters using the category `CREATE_DOCUMENT_FORM` is the `changeableDocument` (document being created) instead of the `currentDocument` (parent of the document being created), see [NXP-12605](https://jira.nuxeo.com/browse/NXP-12605).
+From Nuxeo Platform 5.8, the document used to evaluate action filters using the category `CREATE_DOCUMENT_FORM` is the `changeableDocument` (document being created) instead of the `currentDocument` (parent of the document being created), see [NXP-4865](https://hyland-sync.atlassian.net/browse/NXP-4865).
 
-Permission checks will now fail because there are no security checks on the document until it is created in the repository - see details at [NXP-21465](https://jira.nuxeo.com/browse/NXP-21465).
+Permission checks will now fail because there are no security checks on the document until it is created in the repository - see details at [NXP-17399](https://hyland-sync.atlassian.net/browse/NXP-17399).
 As a workaround, you can define EL expressions, such as `#{documentManager.hasPermission(currentDocument.ref, 'Perm1')}`.
 
 ### Query Models and Result Provider Farms Removal
@@ -230,7 +230,7 @@ Please follow [detailed upgrade notes]({{page space='nxdoc' page='query-models-a
 
 ### Actions on Content View Actions of Ordered Folders
 
-Since [NXP-11845](https://jira.nuxeo.com/browse/NXP-11845), the default content view presenting ordering actions only presents actions with category `ORDERABLE_CURRENT_SELECTION_LIST` (labelled "Orderable Document List Toolbar" in Studio). It previously presented also actions available to non-orderable content views, `CURRENT_SELECTION_LIST` (labelled "Document List Toolbar" in Studio).
+Since [NXP-7600](https://hyland-sync.atlassian.net/browse/NXP-7600), the default content view presenting ordering actions only presents actions with category `ORDERABLE_CURRENT_SELECTION_LIST` (labelled "Orderable Document List Toolbar" in Studio). It previously presented also actions available to non-orderable content views, `CURRENT_SELECTION_LIST` (labelled "Document List Toolbar" in Studio).
 
 When upgrading to 5.7.2 or higher, actions using this category will need to use the `ORDERABLE_CURRENT_SELECTION_LIST` to be available on the default content view `orderable_document_content`.
 

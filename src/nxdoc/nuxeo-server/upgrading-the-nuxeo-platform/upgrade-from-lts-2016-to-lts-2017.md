@@ -41,17 +41,17 @@ Instructions to upgrade your Nuxeo Platform instance from LTS 2016 version to LT
 <tr>
 <td colspan="1">`org.nuxeo.cmis.proxies`</td>
 <td colspan="1">New default value to `true`</td>
-<td colspan="1">[NXP-21828](https://jira.nuxeo.com/browse/NXP-21828)</td>
+<td colspan="1">[NXP-11058](https://hyland-sync.atlassian.net/browse/NXP-11058)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.works.total.default.scheduled.count`</td>
 <td colspan="1">Renamed to `nuxeo.works.total.default.scheduled`</td>
-<td colspan="1">[NXP-22996](https://jira.nuxeo.com/browse/NXP-22996)</td>
+<td colspan="1">[NXP-10835](https://hyland-sync.atlassian.net/browse/NXP-10835)</td>
 </tr>
 <tr>
 <td colspan="1">`repository.clustering.invalidation`</td>
 <td colspan="1">New default value to `pubsub`</td>
-<td colspan="1">[NXP-23055](https://jira.nuxeo.com/browse/NXP-23055)</td>
+<td colspan="1">[NXP-6263](https://hyland-sync.atlassian.net/browse/NXP-6263)</td>
 </tr>
 </tbody>
 </table>
@@ -70,42 +70,42 @@ Instructions to upgrade your Nuxeo Platform instance from LTS 2016 version to LT
 <tr>
 <td colspan="1">`nuxeo.automation.scripting.inline-context-in-params`</td>
 <td colspan="1">Default value to `false`</td>
-<td colspan="1">[NXP-22190](https://jira.nuxeo.com/browse/NXP-22190)</td>
+<td colspan="1">[NXP-15051](https://hyland-sync.atlassian.net/browse/NXP-15051)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.automation.allowVirtualUser`</td>
 <td colspan="1">Default value to `false`</td>
-<td colspan="1">[NXP-21889](https://jira.nuxeo.com/browse/NXP-21889)</td>
+<td colspan="1">[NXP-15086](https://hyland-sync.atlassian.net/browse/NXP-15086)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.core.readacl.async.enabled`</td>
 <td colspan="1">Default value to `true`</td>
-<td colspan="1">[NXP-23788](https://jira.nuxeo.com/browse/NXP-23788)</td>
+<td colspan="1">[NXP-14897](https://hyland-sync.atlassian.net/browse/NXP-14897)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.core.readacl.async.threshold`</td>
 <td colspan="1">Default value to `500`</td>
-<td colspan="1">[NXP-23788](https://jira.nuxeo.com/browse/NXP-23788)</td>
+<td colspan="1">[NXP-14897](https://hyland-sync.atlassian.net/browse/NXP-14897)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.faceted.tag.service.enabled`</td>
 <td colspan="1">Default value to `false`</td>
-<td colspan="1">[NXP-21651](https://jira.nuxeo.com/browse/NXP-21651)</td>
+<td colspan="1">[NXP-4379](https://hyland-sync.atlassian.net/browse/NXP-4379)</td>
 </tr>
 <tr>
 <td colspan="1">`org.nuxeo.runtime.reload_strategy`</td>
 <td colspan="1">Default value to `standby`</td>
-<td colspan="1">[NXP-19326](https://jira.nuxeo.com/browse/NXP-19326)<br/>[NXP-22546](https://jira.nuxeo.com/browse/NXP-22546)</td>
+<td colspan="1">[NXP-417](https://hyland-sync.atlassian.net/browse/NXP-417)<br/>[NXP-10937](https://hyland-sync.atlassian.net/browse/NXP-10937)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.server.tomcat_error.show_report`</td>
 <td colspan="1">Default value to `false`</td>
-<td colspan="1">[NXP-22592](https://jira.nuxeo.com/browse/NXP-22592)</td>
+<td colspan="1">[NXP-22592 (Internal)](https://hyland.atlassian.net/browse/NXP-22592)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.server.tomcat_error.show_report_info`</td>
 <td colspan="1">Default value to `false`</td>
-<td colspan="1">[NXP-22592](https://jira.nuxeo.com/browse/NXP-22592)</td>
+<td colspan="1">[NXP-22592 (Internal)](https://hyland.atlassian.net/browse/NXP-22592)</td>
 </tr>
 </tbody>
 </table>

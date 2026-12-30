@@ -53,8 +53,8 @@ If you are upgrading your NEV version, we highly recommend switching to release 
 This release introduces the capacity for Nuxeo Enhanced Viewer users to redact content. More information can be found in the dedicated [how to use content redaction page]({{page page='how-to-use-content-redaction'}}).
 
 A couple of non-blocker known issues regarding this feature have been identified and will be tackled as soon as possible:
-- Downloading / Printing the redacted version of a PNG file can fail:<br/>[[NEV-604](https://jira.nuxeo.com/browse/NEV-604)]
-- When generating a permanently redacted file, the corresponding notification disappears too quickly:<br/>[[NEV-599](https://jira.nuxeo.com/browse/NEV-599)]
+- Downloading / Printing the redacted version of a PNG file can fail:<br/>[[NEV-97](https://hyland-sync.atlassian.net/browse/NEV-97)]
+- When generating a permanently redacted file, the corresponding notification disappears too quickly:<br/>[[NEV-102](https://hyland-sync.atlassian.net/browse/NEV-102)]
 
 ### Security Notice
 
@@ -78,7 +78,7 @@ topPanel.download.buttons.beanNames=\
   downloadWithCompareButton
 ```
 
-For more information see [NEV-609](https://jira.nuxeo.com/browse/NEV-609).
+For more information see [NEV-92](https://hyland-sync.atlassian.net/browse/NEV-92).
 
 ### Upgrade Notes
 
@@ -154,11 +154,11 @@ topPanel.widgets.beanNames=\
 ```
 
 For more information on various buttons:
-- [NEV-568](https://jira.nuxeo.com/browse/NEV-568) - Redact a text selection
-- [NEV-569](https://jira.nuxeo.com/browse/NEV-569) - Redact an area
-- [NEV-577](https://jira.nuxeo.com/browse/NEV-577) - Generate a redacted version
-- [NEV-573](https://jira.nuxeo.com/browse/NEV-573) - Print redacted version
-- [NEV-584](https://jira.nuxeo.com/browse/NEV-584) - Download a redacted document
+- [NEV-124](https://hyland-sync.atlassian.net/browse/NEV-124) - Redact a text selection
+- [NEV-123](https://hyland-sync.atlassian.net/browse/NEV-123) - Redact an area
+- [NEV-115](https://hyland-sync.atlassian.net/browse/NEV-115) - Generate a redacted version
+- [NEV-119](https://hyland-sync.atlassian.net/browse/NEV-119) - Print redacted version
+- [NEV-112](https://hyland-sync.atlassian.net/browse/NEV-112) - Download a redacted document
 
 ## Noteworthy Changes
 
