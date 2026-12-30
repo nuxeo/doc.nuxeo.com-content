@@ -2,7 +2,7 @@
 title: 'HOWTO: Translate the Nuxeo Platform'
 description: Learn how to translate the Nuxeo Platform.
 review:
-    comment: 'This page is mainly about labels management in Nuxeo JSF UI. An update is planned to include Web UI labels management. See [NXDOC-1436](https://jira.nuxeo.com/browse/NXDOC-1436).'
+    comment: 'This page is mainly about labels management in Nuxeo JSF UI. An update is planned to include Web UI labels management. See [NXDOC-1436](https://hyland.atlassian.net/browse/NXDOC-1436).'
     date: '2017-12-14'
     status: requiresUpdates
 details:
@@ -366,7 +366,7 @@ Before every release, the translations are exported from Crowdin to the [nuxeo-p
 
 Please contact one or several managers of the project if you'd like to contribute translations to a language that's not available on Crowdin yet.
 
-Nuxeo developers will perform the additional steps for this language to be added to the Nuxeo source code (see [NXP-19840](https://jira.nuxeo.com/browse/NXP-19840) as a reference, for instance).
+Nuxeo developers will perform the additional steps for this language to be added to the Nuxeo source code (see [NXP-27510](https://hyland-sync.atlassian.net/browse/NXP-27510) as a reference, for instance).
 
 ### Editing English Labels
 

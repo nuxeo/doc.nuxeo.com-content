@@ -355,7 +355,7 @@ DocumentDB is usually accessed over TLS. See the [TLS/SSL Configuration](#tlsssl
 
 ## Hotfixes and indexes
 
-Since LTS 2021 ([NXP-29261](https://jira.nuxeo.com/browse/NXP-29261)) indexes are defined in document schemas and created during Nuxeo start. This is fine when starting from scratch, but it is not recommended on existing instance with large amount of documents, because creating an index is an heavy operation that can timeout or impact the MongoDB performance.
+Since LTS 2021 ([NXP-9745](https://hyland-sync.atlassian.net/browse/NXP-9745)) indexes are defined in document schemas and created during Nuxeo start. This is fine when starting from scratch, but it is not recommended on existing instance with large amount of documents, because creating an index is an heavy operation that can timeout or impact the MongoDB performance.
 
 Some hotfixes may add missing or needed indexes to improve the overall performances of the platform. By default, a nuxeo server restarting after having installed an Hotfix defining a new index will try to create these indexes if not existing.
 

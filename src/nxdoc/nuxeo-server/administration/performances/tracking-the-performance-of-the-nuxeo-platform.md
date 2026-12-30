@@ -656,7 +656,7 @@ This benchmark was initially run in 2010 against a Nuxeo 5.3.1.
 #### Steps
 
 1.  Tune the database following tips in the Nuxeo PostgreSQL&nbsp;[FAQ](https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server).
-2.  Tune Nuxeo: for mass import, we disable the full-text indexing (as described in the ["Mass import specific tuning" section of PostgreSQL configuration page]({{page page='postgresql'}}#mass-import-specific-tuning)) and disable the ACL optimization ([NXP-4524](https://jira.nuxeo.com/browse/NXP-4524)).
+2.  Tune Nuxeo: for mass import, we disable the full-text indexing (as described in the ["Mass import specific tuning" section of PostgreSQL configuration page]({{page page='postgresql'}}#mass-import-specific-tuning)) and disable the ACL optimization ([NXP-28666](https://hyland-sync.atlassian.net/browse/NXP-28666)).
 3.  Import content: mass import is done using a multi-threaded importer to create File document with an attached text file randomly generated using a French dictionary. Only a percentage of the text file will be indexed for the full text, this ratio simulates the proportion of text in a binary format.
     [Sources of the nuxeo-platform-importer](https://github.com/nuxeo/nuxeo/blob/master/modules/platform/nuxeo-platform-importer/README.md)
 4.  Rebuild full text as described in the ["Mass import specific tuning" FAQ]({{page version='' space='nxdoc' page='postgresql'}}#mass-import-specific-tuning).
@@ -668,7 +668,7 @@ This benchmark was initially run in 2010 against a Nuxeo 5.3.1.
 
     ```
 
-7.  Enable the ACL optimization ([NXP-4524](https://jira.nuxeo.com/browse/NXP-4524)).
+7.  Enable the ACL optimization ([NXP-28666](https://hyland-sync.atlassian.net/browse/NXP-28666)).
 8.  Bench using the same scripts as in continuous integration for writer and reader. Also, we have a navigation bench that randomly browses folders and documents.
 
 #### Results Overview

@@ -417,7 +417,7 @@ The cluster node id should be defined explicitly because this way it's stable, k
 
 Note that if a cluster node crashes, cleaning the `cluster_nodes` and `cluster_invals` tables must be done manually by a DBA as Nuxeo has no way of knowing what nodes are currently connected or not and which should be cleaned.
 
-See [NXP-17180](https://jira.nuxeo.com/browse/NXP-17180) for details.
+See [NXP-15350](https://hyland-sync.atlassian.net/browse/NXP-15350) for details.
 
 ### Notification Subscriptions Upgrade
 
@@ -432,7 +432,7 @@ Run the script file to migrate notification subscriptions ([PostgreSQL](https://
 $ psql -U <nuxeo_user> <nuxeo_db> -f $NUXEO_HOME/bin/upgrade-6.0-7.10/notification-subscriptions-migration.psql.sql   
 ```
 
-See: [NXP-16704](https://jira.nuxeo.com/browse/NXP-16704).
+See: [NXP-19911](https://hyland-sync.atlassian.net/browse/NXP-19911).
 
 ###### Oracle
 
@@ -537,7 +537,7 @@ The [batch upload API]({{page page='batch-upload-endpoint'}}) has changed to be 
 
 {{#> callout type='note' }}
 
-For security reasons, the old API does not allow to use a client-side generated batch id passed as a request header, see [NXP-18030](https://jira.nuxeo.com/browse/NXP-18030) for details.Therefore it is strongly recommended to upgrade to the new batch upload API.
+For security reasons, the old API does not allow to use a client-side generated batch id passed as a request header, see [NXP-6861](https://hyland-sync.atlassian.net/browse/NXP-6861) for details.Therefore it is strongly recommended to upgrade to the new batch upload API.
 
 {{/callout}}
 

@@ -443,7 +443,7 @@ Table **descendants**:
 
 Note that `descendantid` is a `FOREIGN KEY` to `hierarchy.id`.
 
-Another more efficient optimization is used instead for PostgreSQL (see [NXP-5390](http://jira.nuxeo.com/browse/NXP-5390)). For this optimization, an `ancestors` table stores all the ancestors as an array in a single cell. This table is also updated through triggers:
+Another more efficient optimization is used instead for PostgreSQL (see [NXP-29618](https://hyland-sync.atlassian.net/browse/NXP-29618)). For this optimization, an `ancestors` table stores all the ancestors as an array in a single cell. This table is also updated through triggers:
 
 Table **ancestors**:
 

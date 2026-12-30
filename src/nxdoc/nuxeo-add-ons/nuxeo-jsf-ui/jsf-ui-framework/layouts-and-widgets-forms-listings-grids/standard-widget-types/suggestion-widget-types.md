@@ -289,7 +289,7 @@ By default, suggestion widgets assume the vocabulary labels are not localized. I
 
 ###### Properties File Translation
 
-The translations are available is `message_xx.properties` files and the vocabulary only handles the label key. As of Nuxeo 5.8, labels will be translated if the widget is marked as translated in its configuration (but this should be tied to the "localize" property for better consistency so this will likely change in the future, see [NXP-13629](https://jira.nuxeo.com/browse/NXP-13629)):
+The translations are available is `message_xx.properties` files and the vocabulary only handles the label key. As of Nuxeo 5.8, labels will be translated if the widget is marked as translated in its configuration (but this should be tied to the "localize" property for better consistency so this will likely change in the future, see [NXP-20984](https://hyland-sync.atlassian.net/browse/NXP-20984)):
 
 
 ```xml

@@ -211,7 +211,7 @@ As a sample, let's see how we can retrieve a text to use as a watermark from the
 </extension>
 ```
 
-Since Nuxeo 10.10 (LTS 2019), it is required to specify the source mime-type(s) the converter can handle (all the `<sourceMimeType>image/*</sourceMimeType>` in the example, but you can specify more than one). This can be disabled (not recommended) by setting the `nuxeo.convert.enforceSourceMimeTypeCheck` configuration parameter to `false`. (See [this JIRA ticket](https://jira.nuxeo.com/browse/NXP-25840) for more details)
+Since Nuxeo 10.10 (LTS 2019), it is required to specify the source mime-type(s) the converter can handle (all the `<sourceMimeType>image/*</sourceMimeType>` in the example, but you can specify more than one). This can be disabled (not recommended) by setting the `nuxeo.convert.enforceSourceMimeTypeCheck` configuration parameter to `false`. (See [this JIRA ticket](https://hyland-sync.atlassian.net/browse/NXP-10395) for more details)
 
 - Create the `WatermarkChain` automation chain that will be used for the picture conversion, getting the text from the `pictureDocument` and call the registered `watermarkWithText` converter to watermark the image. Here, for the example, we watermark the title of the document on the image:
 

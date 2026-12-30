@@ -442,7 +442,7 @@ The importer requires a lot of memory. Make sure your maximum heap size is set a
 
 N/A: no default value, the parameter is required.
 
-With the following contribution you can configure the importer to work in non-bulk mode, which is a bit slower but allows regular Work instances to be created and directed to specific queues (see [NXP-19573](https://jira.nuxeo.com/browse/NXP-19573) for details):
+With the following contribution you can configure the importer to work in non-bulk mode, which is a bit slower but allows regular Work instances to be created and directed to specific queues (see [NXP-4489](https://hyland-sync.atlassian.net/browse/NXP-4489) for details):
 
 ```xml
 <extension target="org.nuxeo.ecm.platform.importer.service.DefaultImporterComponent"

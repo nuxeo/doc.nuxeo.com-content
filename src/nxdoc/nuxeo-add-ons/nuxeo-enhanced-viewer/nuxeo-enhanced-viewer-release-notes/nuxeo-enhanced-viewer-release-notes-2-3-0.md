@@ -48,14 +48,14 @@ If you have deployed NEV in High Availability mode with Hazelcast, you can not d
 ### Improved Compatibility With Microsoft Office Files
 
 This release introduces a new rendering engine that provides better compatibility when viewing complex Microsoft Office Word, Excel and Powerpoint files.
-<br/>[[NEV-646](https://jira.nuxeo.com/browse/NEV-646)]
+<br/>[[NEV-68](https://hyland-sync.atlassian.net/browse/NEV-68)]
 
 ## Noteworthy Changes
 
-- When using content redaction, downloading any file format with redactions returns a redacted PDF file instead of showing an error.<br/>[[NEV-627](https://jira.nuxeo.com/browse/NEV-627)]
+- When using content redaction, downloading any file format with redactions returns a redacted PDF file instead of showing an error.<br/>[[NEV-78](https://hyland-sync.atlassian.net/browse/NEV-78)]
 
 ## Learn More
 
-[More information about released changes and fixed bugs](https://jira.nuxeo.com/issues/?jql=project IN %28'NEV'%29 AND fixVersion IN %28'arender-2.3.0'%29 ORDER BY type DESC, priority DESC) is available in our bug tracking tool.
+[More information about released changes and fixed bugs](https://hyland-sync.atlassian.net/issues?jql=project%20%3D%20NEV%20AND%20%22text%20fix%20version%5Bshort%20text%5D%22%20~%20%22%27arender-2.3.0%27%22%20ORDER%20BY%20created%20DESC) is available in our bug tracking tool.
 
 {{! /multiexcerpt}}

@@ -13,7 +13,7 @@ tree_item_index: 999
 
 ## Immediate Garbage Collection
 
-Since [LTS 2021-HF35]({{page page='nuxeo-server-release-notes-2021-35'}}) (see [NXP-31594](https://jira.nuxeo.com/browse/NXP-31594)), the Nuxeo Platform deletes orphaned blobs whenever a:
+Since [LTS 2021-HF35]({{page page='nuxeo-server-release-notes-2021-35'}}) (see [NXP-3892](https://hyland-sync.atlassian.net/browse/NXP-3892)), the Nuxeo Platform deletes orphaned blobs whenever a:
 - document is removed
 - document blob property is edited
 - document blob property is dispatched to another blob provider
@@ -28,7 +28,7 @@ Only deployments using the **MongoDB** backend can benefit from this feature. Th
 
 This new GC implementation only works for repositories having the `queryBlobKeys` capability.
 
-Since LTS 2021-HF02 and [NXP-29516](https://jira.nuxeo.com/browse/NXP-29516), the blob keys referenced by a document are stored in its `ecm:blobKeys` field.
+Since LTS 2021-HF02 and [NXP-3971](https://hyland-sync.atlassian.net/browse/NXP-3971), the blob keys referenced by a document are stored in its `ecm:blobKeys` field.
 
 If **ALL** documents of a repository have this field computed, then the repository has the `queryBlobKeys` capability. In other words, a repository with documents created by a nuxeo server with a version prior to LTS 2021.2 / LTS 2021-HF02 **does NOT** have this capability.
 
@@ -142,7 +142,7 @@ In LTS 2021, the default Blob Provider is [DefaultBinaryManager](https://communi
 ```
 nuxeo.core.binarymanager=org.nuxeo.ecm.core.blob.LocalBlobProvider
 ```
-See [NXP-31876](https://jira.nuxeo.com/browse/NXP-31876).
+See [NXP-800](https://hyland-sync.atlassian.net/browse/NXP-800).
 {{/callout}}
 
 ### Disablement
@@ -155,7 +155,7 @@ nuxeo.bulk.action.blobGC.enabled=false
 
 ## Full Garbage Collection
 
-Since [LTS 2021-HF38]({{page page='nuxeo-server-release-notes-2021-38'}}) (see [NXP-28565](https://jira.nuxeo.com/browse/NXP-28565)), a new Full GC implementation is available to scan your blob store in order to detect and delete the blobs that are no longer referenced in your repository.
+Since [LTS 2021-HF38]({{page page='nuxeo-server-release-notes-2021-38'}}) (see [NXP-9924](https://hyland-sync.atlassian.net/browse/NXP-9924)), a new Full GC implementation is available to scan your blob store in order to detect and delete the blobs that are no longer referenced in your repository.
 
 This Full GC leverages the [Bulk Action Framework]({{page page='bulk-action-framework'}}). Like other bulk actions, the following configuration properties can be tweaked to fit your environment:
 ```

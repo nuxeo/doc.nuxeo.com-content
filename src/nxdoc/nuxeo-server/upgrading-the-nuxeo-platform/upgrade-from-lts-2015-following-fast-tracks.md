@@ -198,12 +198,12 @@ history:
 <tr>
 <td colspan="1">`nuxeo.s3storage.bucket.prefix`</td>
 <td colspan="1">**Moved** to `nuxeo.s3storage.bucket_prefix`</td>
-<td colspan="1">[NXP-18565](https://jira.nuxeo.com/browse/NXP-18565)</td>
+<td colspan="1">[NXP-27884](https://hyland-sync.atlassian.net/browse/NXP-27884)</td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.vcs.ddlmode`</td>
 <td colspan="1">**New default value** to `execute` (previously: `compat`)</td>
-<td colspan="1">[NXP-17396](https://jira.nuxeo.com/browse/NXP-17396)</td>
+<td colspan="1">[NXP-4630](https://hyland-sync.atlassian.net/browse/NXP-4630)</td>
 </tr>
 </tbody>
 </table>
@@ -215,7 +215,7 @@ history:
 
 {{! multiexcerpt name='upgrade-8.1-api-Environment.getHome'}}
 
-- Calls to `Environment.getHome()` might need to be replaced with `Environment.getRuntimeHome()` or `Environment.getServerHome()` to ensure that you are using the correct home path in your code. See [NXP-18667](https://jira.nuxeo.com/browse/NXP-18667).
+- Calls to `Environment.getHome()` might need to be replaced with `Environment.getRuntimeHome()` or `Environment.getServerHome()` to ensure that you are using the correct home path in your code. See [NXP-6372](https://hyland-sync.atlassian.net/browse/NXP-6372).
 
 {{! /multiexcerpt}}
 
@@ -235,7 +235,7 @@ The code of `BatchUpdateBlobProvider#processDocumentsUpdate()` was moved to an a
 To upgrade your code:
 
 1. Make your classes to extend `AbstractLiveConnectBlobProvider` which provides implementation of `BatchUpdateBlobProvider`.
-2. Remove call to `getBlobProvider()` or implement it in your custom code. See [NXP-18660](https://jira.nuxeo.com/browse/NXP-18660).
+2. Remove call to `getBlobProvider()` or implement it in your custom code. See [NXP-6744](https://hyland-sync.atlassian.net/browse/NXP-6744).
 
 {{! /multiexcerpt}}
 
@@ -243,7 +243,7 @@ To upgrade your code:
 
 {{! multiexcerpt name='upgrade-8.1-multi-tenant'}}
 
-We removed `multi_tenant_user.xsd` and `multi_tenant_group.xsd` schemas. The `tenantId` field is now part of default `user.xsd` and `group.xsd` schemas. See [NXP-18496](https://jira.nuxeo.com/browse/NXP-18496).
+We removed `multi_tenant_user.xsd` and `multi_tenant_group.xsd` schemas. The `tenantId` field is now part of default `user.xsd` and `group.xsd` schemas. See [NXP-27910](https://hyland-sync.atlassian.net/browse/NXP-27910).
 
 {{! /multiexcerpt}}
 
@@ -269,7 +269,7 @@ We removed `multi_tenant_user.xsd` and `multi_tenant_group.xsd` schemas. The `te
 <tr>
 <td colspan="1">`nuxeo.automation.properties.value.trim`</td>
 <td colspan="1">Force Automation properties value to be trimmed (default:`false`)</td>
-<td colspan="1">[NXP-19170](https://jira.nuxeo.com/browse/NXP-19170)</td>
+<td colspan="1">[NXP-27686](https://hyland-sync.atlassian.net/browse/NXP-27686)</td>
 </tr>
 </tbody>
 </table>
@@ -289,7 +289,7 @@ Stacktraces are now hidden per default in error pages. Activate the `dev mode` (
 
 {{! multiexcerpt name='upgrade-8.2-api-REST-group'}}
 
-REST endpoint `/group/{groupname}` no longer marshall members (users and groups) per default. To keep them present in the response, use `fetch.group=memberUsers` and/or `fetch.group=memberGroups` properties in the request. See [NXP-19112](https://jira.nuxeo.com/browse/NXP-19112).
+REST endpoint `/group/{groupname}` no longer marshall members (users and groups) per default. To keep them present in the response, use `fetch.group=memberUsers` and/or `fetch.group=memberGroups` properties in the request. See [NXP-11517](https://hyland-sync.atlassian.net/browse/NXP-11517).
 
 {{! /multiexcerpt}}
 
@@ -325,7 +325,7 @@ On 7.10-HF12, optimizations are disabled by default. You can add the following c
 
 {{/callout}}
 
-Reference JIRA issue: [NXP-17690](https://jira.nuxeo.com/browse/NXP-17690)
+Reference JIRA issue: [NXP-444](https://hyland-sync.atlassian.net/browse/NXP-444)
 
 From Nuxeo versions 9.3, 8.10-HF18 and 7.10-HF34, additional optimizations were done on vocabulary pages, when showing lots of entries, similar to optimizations previously done for document listings rendering.
 
@@ -335,7 +335,7 @@ These optimizations are not activated by default from 8.10-HF18 and 7.10-HF34. Y
 
 {{/callout}}
 
-Reference JIRA issue: [NXP-23394](https://jira.nuxeo.com/browse/NXP-23394)
+Reference JIRA issue: [NXP-17174](https://hyland-sync.atlassian.net/browse/NXP-17174)
 
 {{! /multiexcerpt}}
 
@@ -380,7 +380,7 @@ You can disable it using:
 ```
 
 This is required for the addon [Nuxeo for Salesforce](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxeo-salesforce).
-See [NXP-19629](https://jira.nuxeo.com/browse/NXP-19629) for details.
+See [NXP-17583](https://hyland-sync.atlassian.net/browse/NXP-17583) for details.
 
 {{! /multiexcerpt}}
 
@@ -388,7 +388,7 @@ See [NXP-19629](https://jira.nuxeo.com/browse/NXP-19629) for details.
 
 {{! multiexcerpt name='upgrade-8.3-api-coreSession_methods'}}
 
-- The following methods are deprecated in order to introduce same methods with a `var args` argument `CopyOption`. See [NXP-19740](https://jira.nuxeo.com/browse/NXP-19740) for details.
+- The following methods are deprecated in order to introduce same methods with a `var args` argument `CopyOption`. See [NXP-6354](https://hyland-sync.atlassian.net/browse/NXP-6354) for details.
     * `CoreSession#copy(DocumentRef, DocumentRef, String)`
     * `CoreSession#copy(List<DocumentRef>, DocumentRef)`
     * `CoreSession#copyProxyAsDocument(DocumentRef, DocumentRef, String)`
@@ -402,7 +402,7 @@ See [NXP-19629](https://jira.nuxeo.com/browse/NXP-19629) for details.
 
 The `canceled` and `completed` states are removed from the work's API. So you can't get results from completed works anymore. Instead you should store results by means of the `transient store`.
 The previous way of querying for queue's counter has been deprecated by a the new API `org.nuxeo.ecm.core.work.api.WorkManager.getMetrics(String)` which provides you with the consistent set of counters.
-See [NXP-19160](https://jira.nuxeo.com/browse/NXP-19160) for details.
+See [NXP-6367](https://hyland-sync.atlassian.net/browse/NXP-6367) for details.
 
 {{! /multiexcerpt}}
 
@@ -410,9 +410,9 @@ See [NXP-19160](https://jira.nuxeo.com/browse/NXP-19160) for details.
 
 {{! multiexcerpt name='upgrade-8.3-code-RESTWorkflow'}}
 
-The `url` property of a workflow blob has been moved to the `data` property. See [NXP-19640](https://jira.nuxeo.com/browse/NXP-19640) for details.
+The `url` property of a workflow blob has been moved to the `data` property. See [NXP-27566](https://hyland-sync.atlassian.net/browse/NXP-27566) for details.
 
-The `url` property of a blob is now following the correct pattern. Previously `../[thumbnail:thumb:thumbnail/retrievedFile.png](http://thumbnailthumbthumbnail)` is now `../[thumb:thumbnail/retrievedFile.png](http://thumbthumbnail)`. See [NXP-18239](http://jira.nuxeo.com/browse/NXP-18239) for details.
+The `url` property of a blob is now following the correct pattern. Previously `../[thumbnail:thumb:thumbnail/retrievedFile.png](http://thumbnailthumbthumbnail)` is now `../[thumb:thumbnail/retrievedFile.png](http://thumbthumbnail)`. See [NXP-27987](https://hyland-sync.atlassian.net/browse/NXP-27987) for details.
 
 {{! /multiexcerpt}}
 
@@ -432,7 +432,7 @@ The previous behavior can be re-activated using:
 </extension>
 ```
 
-See [NXP-19441](https://jira.nuxeo.com/browse/NXP-19441) for details.
+See [NXP-11465](https://hyland-sync.atlassian.net/browse/NXP-11465) for details.
 
 {{! /multiexcerpt}}
 
@@ -467,17 +467,17 @@ The [Nuxeo JSF UI](https://connect.nuxeo.com/nuxeo/site/marketplace/package/nuxe
 
 {{! multiexcerpt name='upgrade-8.10-deprecated-apis'}}
 
-- Extension point `request-configuration` of `org.nuxeo.ecm.webengine.WebEngineComponent` is now obsolete: a transaction will always be started when calling a WebEngine endpoint. [NXP-20045](https://jira.nuxeo.com/browse/NXP-20045)
+- Extension point `request-configuration` of `org.nuxeo.ecm.webengine.WebEngineComponent` is now obsolete: a transaction will always be started when calling a WebEngine endpoint. [NXP-17534](https://hyland-sync.atlassian.net/browse/NXP-17534)
 
-- `NuxeoAuthenticationFilter#DEFAULT_START_PAGE` has been removed, use `LoginScreenHelper.getStartupPagePath()` instead. See [NXP-19992](https://jira.nuxeo.com/browse/NXP-19992) for details.
+- `NuxeoAuthenticationFilter#DEFAULT_START_PAGE` has been removed, use `LoginScreenHelper.getStartupPagePath()` instead. See [NXP-2359](https://hyland-sync.atlassian.net/browse/NXP-2359) for details.
 
-- Compatibility `AssetLibrary` document type has been removed. You must update your database to change the type from `AssetLibrary` to `Domain`. See [NXP-20943](https://jira.nuxeo.com/browse/NXP-20943) for details.
+- Compatibility `AssetLibrary` document type has been removed. You must update your database to change the type from `AssetLibrary` to `Domain`. See [NXP-2134](https://hyland-sync.atlassian.net/browse/NXP-2134) for details.
     ```sql
     # PostgreSQL Update Query
     UPDATE hierarchy SET primarytype = 'Domain' WHERE primarytype = 'AssetLibrary';
     ```
 
-- `Framework.getService(CoreSession.class)` has been removed. You must use `Framework.getService(CoreSessionService.class).createCoreSession(repositoryName, principal)` instead. See [NXP-20083](https://jira.nuxeo.com/browse/NXP-20083) for details.
+- `Framework.getService(CoreSession.class)` has been removed. You must use `Framework.getService(CoreSessionService.class).createCoreSession(repositoryName, principal)` instead. See [NXP-6340](https://hyland-sync.atlassian.net/browse/NXP-6340) for details.
 
 - All DataModel and DocumentPart public APIs have been deprecated, and reserved for internal use:
     ```
@@ -531,7 +531,7 @@ Nuxeo DAM now requires ccextractor for video closed captions extraction.
 <tr>
 <td colspan="1">`nuxeo.picture.migration.enabled`</td>
 <td colspan="1">When set to `false` allows to disable the picture migration that is run on startup and that can be slow on big volume.</td>
-<td colspan="1">[NXP-19812](https://jira.nuxeo.com/browse/NXP-19812)</td>
+<td colspan="1">[NXP-11386](https://hyland-sync.atlassian.net/browse/NXP-11386)</td>
 </tr>
 </tbody>
 </table>
@@ -550,7 +550,7 @@ Nuxeo DAM now requires ccextractor for video closed captions extraction.
 <tr>
 <td colspan="1">`elastcisearch.reindex.onStartup`</td>
 <td colspan="1">**Moved** to `elasticsearch.reindex.onStartup`</td>
-<td colspan="1">[NXP-20867](https://jira.nuxeo.com/browse/NXP-20867)</td>
+<td colspan="1">[NXP-27256](https://hyland-sync.atlassian.net/browse/NXP-27256)</td>
 </tr>
 </tbody>
 </table>
@@ -580,7 +580,7 @@ As dots (`.`) are not longer accepted in a property name, we replaced properties
 In order to fetch all documents, we recommend you to use the scroll API instead (`ElasticSearchComponent.scroll(NxQueryBuilder, long)`).
 All queries made with a `-1` as limit will fail unless you update the `index.max_result_window` setting on ES cluster (highly unrecommended).
 
-See [NXP-19194](https://jira.nuxeo.com/browse/NXP-19194) for details.
+See [NXP-11499](https://hyland-sync.atlassian.net/browse/NXP-11499) for details.
 
 {{! /multiexcerpt}}
 
@@ -617,7 +617,7 @@ The default distribution tested in functional tests is now a simple
 `nuxeo-server-tomcat` without the `nuxeo-jsf-ui` package installed.
 
 [tools-nuxeo-ftest](https://github.com/nuxeo/tools-nuxeo-ftest)
-has been updated for this purpose, see [NXBT-1351](https://jira.nuxeo.com/browse/NXBT-1351).
+has been updated for this purpose, see [NXBT-1351 (Internal)](https://hyland.atlassian.net/browse/NXBT-1351).
 
 Consequently, if you need to run functional tests against a distribution including the `nuxeo-jsf-ui` package, you need to specify it explicitly in the `itests.xml` file:
 
@@ -642,7 +642,7 @@ Having the following dependency in the `pom.xml`:
 </dependency>
 ```
 
-See [NXP-19790](https://jira.nuxeo.com/browse/NXP-19790) and [NXP-20938](https://jira.nuxeo.com/browse/NXP-20938) for details.
+See [NXP-2390](https://hyland-sync.atlassian.net/browse/NXP-2390) and [NXP-2137](https://hyland-sync.atlassian.net/browse/NXP-2137) for details.
 
 #### Impact on Nuxeo Packages
 
@@ -694,7 +694,7 @@ Same thing about the `nuxeo-web-ui` package.
 
 As mentioned above in the [Functional Tests](#functional-tests) section, if the functional tests of a Nuxeo package need to be run against a distribution including the `nuxeo-jsf-ui` package, it needs to be specified explicitly in the `itests.xml` file.
 
-See [NXP-20939](https://jira.nuxeo.com/browse/NXP-20939) for details.
+See [NXP-2136](https://hyland-sync.atlassian.net/browse/NXP-2136) for details.
 {{! /multiexcerpt}}
 
 ** Moved Code **
@@ -723,7 +723,7 @@ The operations used by select2 widgets have been extracted from the nuxeo-platfo
 
 {{! multiexcerpt name='upgrade-8.10-NuxeoPackages-digital-signature'}}
 
-Only administrators can use `signPDF` and `signPDFDocument` Operations. Otherwise an `OperationException` is thrown. See [NXP-15990](https://jira.nuxeo.com/browse/NXP-15990) for details.
+Only administrators can use `signPDF` and `signPDFDocument` Operations. Otherwise an `OperationException` is thrown. See [NXP-7158](https://hyland-sync.atlassian.net/browse/NXP-7158) for details.
 
 {{! /multiexcerpt}}
 

@@ -257,7 +257,7 @@ The complete reference is available at [http://community.nuxeo.com/api/nuxeo/rel
 
 {{#> callout type='note' }}
 
-There are some inconsistencies between variables exposed in layout/widget definitions and variables exposed in layout/widget templates. You can follow issue [NXP-10423](https://jira.nuxeo.com/browse/NXP-10423) for improvements about this.
+There are some inconsistencies between variables exposed in layout/widget definitions and variables exposed in layout/widget templates. You can follow issue [NXP-13253](https://hyland-sync.atlassian.net/browse/NXP-13253) for improvements about this.
 
 {{/callout}}
 

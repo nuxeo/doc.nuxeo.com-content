@@ -50,6 +50,6 @@ However, I think it would be much easier to move your old workflow to the new on
 *   define what variable you need in the new workflow (most probably docId, repo name ....),
 *   get the variable from the unfinished process instance in the old jBPM table (object are just serialized into it).
 
-See [NXP-2850](https://jira.nuxeo.com/browse/NXP-2850) for technical details.
+See [NXP-3310](https://hyland-sync.atlassian.net/browse/NXP-3310) for technical details.
 
 {{! /multiexcerpt}}

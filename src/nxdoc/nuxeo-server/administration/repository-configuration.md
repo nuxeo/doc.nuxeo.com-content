@@ -459,11 +459,11 @@ It's possible on select databases to use a more efficient id representation:
 The following values for idType are possible:
 
 - **varchar**: a varchar-based UUID (the default),
-- **uuid**: a native uuid (only on PostgreSQL ([NXP-4803](https://jira.nuxeo.com/browse/NXP-4803))),
+- **uuid**: a native uuid (only on PostgreSQL ([NXP-28581](https://hyland-sync.atlassian.net/browse/NXP-28581))),
 - **sequence**: a sequence-based integer on:
-    - PostgreSQL [NXP-10894](https://jira.nuxeo.com/browse/NXP-10894)
-    - Oracle [NXP-13800](https://jira.nuxeo.com/browse/NXP-13800)
-    - SQL Server 2012 (not Azure) [NXP-10912](https://jira.nuxeo.com/browse/NXP-10912).</br>
+    - PostgreSQL [NXP-13014](https://hyland-sync.atlassian.net/browse/NXP-13014)
+    - Oracle [NXP-4825](https://hyland-sync.atlassian.net/browse/NXP-4825)
+    - SQL Server 2012 (not Azure) [NXP-13009](https://hyland-sync.atlassian.net/browse/NXP-13009).</br>
     Instead of just `sequence` you can also use `sequence:your_sequence_name` if you want to use another sequence than the default one (`hierarchy_seq`).
 
 When using a sequence, the document ids will be simple incremental small integers instead of randomly-generated UUIDs.
@@ -478,7 +478,7 @@ Low-level database constraints that disallow multiple children with the same nam
 <childNameUniqueConstraintEnabled>true</childNameUniqueConstraintEnabled>
 ```
 
-This is available and enabled by default on PostgreSQL since Nuxeo 9.2 ([NXP-22421](https://jira.nuxeo.com/browse/NXP-22421)).
+This is available and enabled by default on PostgreSQL since Nuxeo 9.2 ([NXP-10960](https://hyland-sync.atlassian.net/browse/NXP-10960)).
 
 ### Indexing Options
 
@@ -530,7 +530,7 @@ If you set both included and excluded types, only the included types configurati
 - **analyzer**: a full-text analyzer, the content of this attribute depends on the backend used:
   - H2: a Lucene analyzer, for instance `org.apache.lucene.analysis.fr.FrenchAnalyzer`. The default is an English analyzer.
   - PostgreSQL: a Text Search configuration, for instance `french`. The default is **english**. See [the PostgreSQL documentation](http://www.postgresql.org/docs/8.3/static/textsearch-configuration.html)
-  - Oracle: an Oracle PARAMETERS for full-text, as defined by the [Oracle Text Indexing Elements](http://download.oracle.com/docs/cd/B19306_01/text.102/b14218/cdatadic.htm) (see [NXP-4035](https://jira.nuxeo.com/browse/NXP-4035) for details).
+  - Oracle: an Oracle PARAMETERS for full-text, as defined by the [Oracle Text Indexing Elements](http://download.oracle.com/docs/cd/B19306_01/text.102/b14218/cdatadic.htm) (see [NXP-28772](https://hyland-sync.atlassian.net/browse/NXP-28772) for details).
   - Microsoft SQL Server: a full-text LANGUAGE, for instance `english`, as defined in the [Microsoft Documentation](https://docs.microsoft.com/en-us/sql/t-sql/queries/contains-transact-sql). The default is `english`.
   - other backends don't have configurable full-text analyzers.
 
@@ -614,7 +614,7 @@ Depending on the chosen mode, the DDL to be executed may not be executed at all 
 
 For Nuxeo 6.0-HF24+ and Nuxeo 7.10-HF01+ the default is **compat**. For Nuxeo 8.1 and above the default is **execute**.
 
-See [NXP-17396](https://jira.nuxeo.com/browse/NXP-17396) for details about `<ddlMode>` implementation.
+See [NXP-4630](https://hyland-sync.atlassian.net/browse/NXP-4630) for details about `<ddlMode>` implementation.
 
 ```xml
 <noDDL>true</noDDL> <!-- deprecated -->

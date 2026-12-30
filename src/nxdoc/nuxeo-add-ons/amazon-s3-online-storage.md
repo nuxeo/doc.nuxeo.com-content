@@ -271,7 +271,7 @@ When upgrading to `lts-2025` from a previous Nuxeo version where the data is enc
 
 ##### With a KMS Managed Key
 
-Since `2023.17` ([NXP-32760](https://jira.nuxeo.com/browse/NXP-32760)), you can enable [client-side encryption with AWS KMS](https://docs.aws.amazon.com/kms/latest/cryptographic-details/client-side-encryption.html) by defining the KMS key ID in the `nuxeo.conf`:
+Since `2023.17` ([NXP-3859](https://hyland-sync.atlassian.net/browse/NXP-3859)), you can enable [client-side encryption with AWS KMS](https://docs.aws.amazon.com/kms/latest/cryptographic-details/client-side-encryption.html) by defining the KMS key ID in the `nuxeo.conf`:
 
 ```text
 nuxeo.s3storage.crypt.kms.clientside.key=your-kms-key-id

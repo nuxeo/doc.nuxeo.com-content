@@ -29,7 +29,7 @@ These upgrade notes assume that Nuxeo Server is on 2021 and up to date with the 
 
 Java 17 is now required to build Nuxeo and its packages.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31182](https://jira.nuxeo.com/browse/NXP-31182)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-1001](https://hyland-sync.atlassian.net/browse/NXP-1001)
 
 #### Update Nuxeo Docker Image to Use Rocky Linux Instead of CentOS
 
@@ -45,13 +45,13 @@ The following OS packages were removed:
 - **ufraw**: unavailable since not maintained. Yet, ImageMagick is able to identify/convert raw image formats such as .cr2 and .dng, though ufraw-batch is not installed.
 - **Python 2**: deprecated since January 1, 2020, only Python 3 is available.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31458](https://jira.nuxeo.com/browse/NXP-31458)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-934](https://hyland-sync.atlassian.net/browse/NXP-934)
 
 #### Make certificateKeyAlias Value Configurable From nuxeo.conf
 
 A new nuxeo.conf property is available to configure the alias name for the certificate used in the HTTPS configuration: nuxeo.server.https.keyAlias
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31425](https://jira.nuxeo.com/browse/NXP-31425)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9265](https://hyland-sync.atlassian.net/browse/NXP-9265)
 
 ## Core Storage
 
@@ -65,7 +65,7 @@ If you have H2 data persisted by a previous version of Nuxeo, you should delete 
 
 Otherwise, you can also follow the [migration steps](https://www.h2database.com/html/migration-to-v2.html) detailed by the maintainer of the H2 library.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31810](https://jira.nuxeo.com/browse/NXP-31810)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-815](https://hyland-sync.atlassian.net/browse/NXP-815)
 
 #### Upgrade to Hibernate 5
 
@@ -131,7 +131,7 @@ The `classes/class` list has been removed from the hibernateConfiguration contri
  <https://github.com/hibernate/hibernate-orm/blob/5.6/changelog.txt>
  <https://hibernate.org/orm/releases/5.6/>
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31791](https://jira.nuxeo.com/browse/NXP-31791)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16091](https://hyland-sync.atlassian.net/browse/NXP-16091)
 
 ### Recommended Changes
 
@@ -145,7 +145,7 @@ db.default.createIndex(
 ```
 Otherwise, the nuxeo server will attempt to create this index if not present at start-up.  In the case of an existing instance with large amounts of documents, this process may time out and/or affect performance.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31530](https://jira.nuxeo.com/browse/NXP-31530)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9257](https://hyland-sync.atlassian.net/browse/NXP-9257)
 
 #### Fix Removal of 'Aceinfo' Directory Entries When a Document Is Deleted
 
@@ -159,7 +159,7 @@ nuxeo.aceinfo.gc.enabled=true
 ```
 VCS users will need to make their own index.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31459](https://jira.nuxeo.com/browse/NXP-31459)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16125](https://hyland-sync.atlassian.net/browse/NXP-16125)
 
 #### Create a MongoTransientStore That Can Handle Large Number Params
 
@@ -169,7 +169,7 @@ nuxeo.transientstore.provider=mongodb
 ```
 Note that on LTS 2023 this implementation is used by default.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31311](https://jira.nuxeo.com/browse/NXP-31311)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-24959](https://hyland-sync.atlassian.net/browse/NXP-24959)
 
 ## Opensearch
 
@@ -179,13 +179,13 @@ Note that on LTS 2023 this implementation is used by default.
 
 When using an HTML Note document, only the fulltext (extracted text) is submitted to elastic for indexation.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31698](https://jira.nuxeo.com/browse/NXP-31698)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9241](https://hyland-sync.atlassian.net/browse/NXP-9241)
 
 #### Add an Option to Disable Hostname Verification During Elastic/Opensearch SSL Handshake
 
 You can now use `elasticsearch.restClient.ssl.certificate.verification=false` to disable hostname verification during SSL handshake for accessing a testing instance of OpenSearch or Elasticsearch running with a test certificate.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31837](https://jira.nuxeo.com/browse/NXP-31837)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9218](https://hyland-sync.atlassian.net/browse/NXP-9218)
 
 ## Bulk Service (Aka "Bulk Action Framework")
 
@@ -200,7 +200,7 @@ nuxeo.bulk.action.recomputeViews.maxRetries=1
 nuxeo.bulk.action.recomputeVideoConversions.maxRetries=1
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31550](https://jira.nuxeo.com/browse/NXP-31550)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-24928](https://hyland-sync.atlassian.net/browse/NXP-24928)
 
 #### Add a nuxeo.conf Property to Disable Immediate Blob Garbage Collection
 
@@ -209,7 +209,7 @@ To disable the immediate document's blobs garbage collection, set the following 
 nuxeo.bulk.action.blobGC.enabled=false
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31794](https://jira.nuxeo.com/browse/NXP-31794)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9228](https://hyland-sync.atlassian.net/browse/NXP-9228)
 
 ## Monitoring
 
@@ -219,7 +219,7 @@ nuxeo.bulk.action.blobGC.enabled=false
 
 There is now a metric to count the number of messages published using the PubSub service.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-29386](https://jira.nuxeo.com/browse/NXP-29386)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9703](https://hyland-sync.atlassian.net/browse/NXP-9703)
 
 ## Nuxeo Streams
 
@@ -230,7 +230,7 @@ There is now a metric to count the number of messages published using the PubSub
 Nuxeo is now relying on the default Kafka broker topic replication factor when creating a new topic. This is configured with `kafka.default.replication.factor=-1`.
 Note that it works only with Kafka cluster >= 2.4, if you want to use an older Kafka cluster, you have to set explicitly the replication factor in Nuxeo to something > 0.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31621](https://jira.nuxeo.com/browse/NXP-31621)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-24920](https://hyland-sync.atlassian.net/browse/NXP-24920)
 
 ## Miscellaneous
 
@@ -241,7 +241,7 @@ Note that it works only with Kafka cluster >= 2.4, if you want to use an older K
 Addons declaring Jackson artifacts in their `dependencyManagment` section can remove them, as `jackson-bom` is now imported in the Maven dependency graph of the Nuxeo Platform.
 This will ease Jackson security upgrades for all Nuxeo artefacts.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31455](https://jira.nuxeo.com/browse/NXP-31455)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-936](https://hyland-sync.atlassian.net/browse/NXP-936)
 
 ## Deprecated
 
@@ -249,7 +249,7 @@ This will ease Jackson security upgrades for all Nuxeo artefacts.
 
 The `Document.FetchByProperty` operation is deprecated. From now, use `Repository.Query` to fetch documents by a property.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31259](https://jira.nuxeo.com/browse/NXP-31259)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-986](https://hyland-sync.atlassian.net/browse/NXP-986)
 
 ## Farewell
 
@@ -259,13 +259,13 @@ Redis support in Nuxeo has been removed as it isn't an interesting configuration
 
 The StreamWorkManager is now the default implementation of the platform.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31901](https://jira.nuxeo.com/browse/NXP-31901)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-797](https://hyland-sync.atlassian.net/browse/NXP-797)
 
 ### Chronicle Queue
 
 Chronicle Queue is no longer available as log implementation. It is replaced by an In-Memory one for test and dev purpose (no cluster capability, no persistence after restart). Use Kafka for production environment.
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31296](https://jira.nuxeo.com/browse/NXP-31296)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-974](https://hyland-sync.atlassian.net/browse/NXP-974)
 
 ### Remove Deprecated Code Since 5.x
 
@@ -413,7 +413,7 @@ Chronicle Queue is no longer available as log implementation. It is replaced by 
 
 `org.nuxeo.ecm.routing:nuxeo-routing-dm` was replaced by the Graph API, no replacement
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31639](https://jira.nuxeo.com/browse/NXP-31639)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-5901](https://hyland-sync.atlassian.net/browse/NXP-5901)
 
 ### Remove Deprecated Code Since 6.0
 
@@ -471,7 +471,7 @@ Chronicle Queue is no longer available as log implementation. It is replaced by 
 - `org.nuxeo.ecm.platform.suggestbox.service.suggesters.DocumentSearchByDateSuggester` was not used, no replacement
 - `org.nuxeo.ecm.platform.suggestbox.service.suggesters.DocumentSearchByPropertySuggester` was not used, no replacement
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31640](https://jira.nuxeo.com/browse/NXP-31640)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-5900](https://hyland-sync.atlassian.net/browse/NXP-5900)
 
 ### Remove Deprecated Code Since 7.10
 
@@ -559,7 +559,7 @@ Chronicle Queue is no longer available as log implementation. It is replaced by 
 - `org.nuxeo.theme.styling.service.descriptors.ThemePage` was removed
 - `org.nuxeo.ecm.webengine.jaxrs.coreiodelegate.DocumentModelJsonReaderLegacy` was removed as it used `org.nuxeo.ecm.automation.jaxrs.io.documents.JSONDocumentModelReader`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31534](https://jira.nuxeo.com/browse/NXP-31534)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-5917](https://hyland-sync.atlassian.net/browse/NXP-5917)
 
 ### Remove Deprecated Code Since 8.10
 
@@ -619,7 +619,7 @@ Chronicle Queue is no longer available as log implementation. It is replaced by 
 - `org.nuxeo.ecm.platform.routing.core.io.TaskCompletionRequestLegacyJsonReader` was replaced by `TaskCompletionRequestJsonReader`
 - `org.nuxeo.ecm.platform.routing.core.io.WorkflowRequestLegacyJsonReader` was replaced by `WorkflowRequestJsonReader`
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31535](https://jira.nuxeo.com/browse/NXP-31535)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-5916](https://hyland-sync.atlassian.net/browse/NXP-5916)
 
 ### Remove Deprecated Code Since 9.10
 
@@ -853,7 +853,7 @@ Chronicle Queue is no longer available as log implementation. It is replaced by 
 - `org.nuxeo.ecm.webengine.model.TypeNotFoundException` was replaced by `org.nuxeo.ecm.webengine.model.exceptions.WebResourceNotFoundException`
 - `org.nuxeo.ecm.webengine.jaxrs.session.CoreExceptionMapper` was not used, no replacement
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31536](https://jira.nuxeo.com/browse/NXP-31536)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-5915](https://hyland-sync.atlassian.net/browse/NXP-5915)
 
 ## Dependencies Upgrade Versions
 
@@ -872,7 +872,7 @@ org.apache.xmlbeans:xmlbean
 ```
 See the Apache POI [History of changes](https://poi.apache.org/changes.html).
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31787](https://jira.nuxeo.com/browse/NXP-31787)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-24900](https://hyland-sync.atlassian.net/browse/NXP-24900)
 
 #### Upgrade Apache mina-core to 2.1.5
 
@@ -889,7 +889,7 @@ Note that `apacheds-kerberos-shared` was previously made available as a transiti
 org.apache.directory.server:apacheds-core:1.5.1
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31786](https://jira.nuxeo.com/browse/NXP-31786)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-16095](https://hyland-sync.atlassian.net/browse/NXP-16095)
 
 #### Upgrade OpenSAML to 4.3.0
 
@@ -911,7 +911,7 @@ import org.opensaml.saml.saml2.core.Attribute;
 import org.opensaml.core.xml.schema.impl.XSAnyImpl;
 ```
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31847](https://jira.nuxeo.com/browse/NXP-31847)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-9216](https://hyland-sync.atlassian.net/browse/NXP-9216)
 
 ### Other Dependency Version Upgrades
 
@@ -1907,7 +1907,7 @@ The following Maven dependencies, unused, were removed from the root POM:
 </table>
 </div>
 
-<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-31492](https://jira.nuxeo.com/browse/NXP-31492)
+<i class="fa fa-long-arrow-right" aria-hidden="true"></i>&nbsp;More on JIRA ticket [NXP-5929](https://hyland-sync.atlassian.net/browse/NXP-5929)
 
 ## Complementary Information
 

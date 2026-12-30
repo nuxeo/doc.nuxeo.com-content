@@ -28,7 +28,7 @@ tree_item_index: 97
 <tr>
 <td colspan="1">`nuxeo.server.hsts.enabled`</td>
 <td colspan="1">Default value to `false`</td>
-<td colspan="1">[NXP-24030](https://jira.nuxeo.com/browse/NXP-24030)</td>
+<td colspan="1">[NXP-10733](https://hyland-sync.atlassian.net/browse/NXP-10733)</td>
 </tr>
 </tbody>
 </table>
@@ -42,7 +42,7 @@ tree_item_index: 97
 
 You should now use `com.fasterxml.jackson.core:jackson-*`, instead of `net.sf.json-lib:json-lib`.
 
-See [NXP-24093](https://jira.nuxeo.com/browse/NXP-24093).
+See [NXP-6226](https://hyland-sync.atlassian.net/browse/NXP-6226).
 
 {{! /multiexcerpt}}
 
@@ -52,7 +52,7 @@ See [NXP-24093](https://jira.nuxeo.com/browse/NXP-24093).
 
 CSRF protection is activated by default and based on the CORS configuration, along with its `allowOrigin` and `supportedMethods` parameters, which by default doesn't allow any cross origin.
 
-See [NXP-24331](https://jira.nuxeo.com/browse/NXP-24331).
+See [NXP-14835](https://hyland-sync.atlassian.net/browse/NXP-14835).
 
 {{! /multiexcerpt}}
 
@@ -66,7 +66,7 @@ Class removed: `VideoAutomaticConversionListener`, `VideoStoryboardListener` and
 
 Class added: `VideoInfoWork` and `VideoStoryboardWork`.
 
-See [NXP-24316](https://jira.nuxeo.com/browse/NXP-24316).
+See [NXP-10699](https://hyland-sync.atlassian.net/browse/NXP-10699).
 
 {{! /multiexcerpt}}
 
@@ -75,7 +75,7 @@ See [NXP-24316](https://jira.nuxeo.com/browse/NXP-24316).
 {{! multiexcerpt name='upgrade-10.1-behavior.field.version.indexed'}}
 - `ecm:versionVersionableId` is now indexed by Elasticsearch.
 </br>
-  See [NXP-24114](https://jira.nuxeo.com/browse/NXP-24114).
+  See [NXP-17023](https://hyland-sync.atlassian.net/browse/NXP-17023).
 
 {{! /multiexcerpt}}
 
@@ -83,7 +83,7 @@ See [NXP-24316](https://jira.nuxeo.com/browse/NXP-24316).
 
 - Exception stack trace is no longer written in the response by default. Use parameter `org.nuxeo.rest.stack.enable` to enable it.
 </br>
-  See [NXP-23861](https://jira.nuxeo.com/browse/NXP-23861).
+  See [NXP-26399](https://hyland-sync.atlassian.net/browse/NXP-26399).
 
 {{! /multiexcerpt}}
 
@@ -95,7 +95,7 @@ See [NXP-24316](https://jira.nuxeo.com/browse/NXP-24316).
 
 `@LocalDeploy` is now deprecated it must not be used anymore, use `@Deploy` instead that now allows you to deploy local contributions.
 
-See [NXP-22544](https://jira.nuxeo.com/browse/NXP-22544).
+See [NXP-10939](https://hyland-sync.atlassian.net/browse/NXP-10939).
 
 {{! /multiexcerpt}}
 
@@ -105,7 +105,7 @@ See [NXP-22544](https://jira.nuxeo.com/browse/NXP-22544).
 
 `CoreSession.close()` is deprecated and should not be used anymore.
 
-See [NXP-24089](https://jira.nuxeo.com/browse/NXP-24089).
+See [NXP-6230](https://hyland-sync.atlassian.net/browse/NXP-6230).
 
 {{! /multiexcerpt}}
 
@@ -207,7 +207,7 @@ The import constraints have been relaxed, it's now possible to allow specific Ja
 - `org.nuxeo.ecm.core.api.impl.blob.JSONBlob`
 - `org.nuxeo.ecm.core.api.NuxeoException`
 
-See [NXP-25020](https://jira.nuxeo.com/browse/NXP-25020) and [NXP-25211](https://jira.nuxeo.com/browse/NXP-25211).
+See [NXP-10573](https://hyland-sync.atlassian.net/browse/NXP-10573) and [NXP-10539](https://hyland-sync.atlassian.net/browse/NXP-10539).
 {{! /multiexcerpt}}
 
 #### TrashService
@@ -229,7 +229,7 @@ During migration, documents in state `deleted` will receive the `isTrashed` prop
 Migrator behavior has changed in 10.3, now documents in state `deleted` will receive the `isTrashed` property set to true and migrator will follow transition `undelete` if possible, if not it will set `project` state.
 {{/callout}}
 
-See [NXP-24850](https://jira.nuxeo.com/browse/NXP-24850).
+See [NXP-1688](https://hyland-sync.atlassian.net/browse/NXP-1688).
 
 {{! /multiexcerpt}}
 
@@ -241,7 +241,7 @@ See [NXP-24850](https://jira.nuxeo.com/browse/NXP-24850).
   `TransactionalFeature` has been moved from `nuxeo-core-test` to `nuxeo-runtime-test`:</br>
     `org.nuxeo.ecm.core.test.TransactionalFeature` becomes `org.nuxeo.runtime.test.runner.TransactionalFeature`
 
-See [NXP-25197](https://jira.nuxeo.com/browse/NXP-25197).
+See [NXP-5632](https://hyland-sync.atlassian.net/browse/NXP-5632).
 {{! /multiexcerpt}}
 
 
@@ -257,13 +257,13 @@ See [NXP-25197](https://jira.nuxeo.com/browse/NXP-25197).
   - Atomic increment:
     - addAndGet(String key, long delta)
 
-  See [NXP-23745](https://jira.nuxeo.com/browse/NXP-23745).
+  See [NXP-10754](https://hyland-sync.atlassian.net/browse/NXP-10754).
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-10.2-code.skipAggregates'}}
 - You can add the skipAggregates=true http header when invoking the search rest endpoint to skip any aggregation computation on a page provider query.
 
-  See [NXP-25158](https://jira.nuxeo.com/browse/NXP-25158).
+  See [NXP-10546](https://hyland-sync.atlassian.net/browse/NXP-10546).
 {{! /multiexcerpt}}
 
 
@@ -272,7 +272,7 @@ See [NXP-25197](https://jira.nuxeo.com/browse/NXP-25197).
 {{! multiexcerpt name='upgrade-10.2-operation.SuggestUserEntries'}}
 Since Nuxeo 10.2 and 9.10-HF03, the `SuggestUserEntries` operation performs a full name user search, e.g. typing "John Do" returns the user with first name "John" and last name "Doe".
 
-See [NXP-24583](https://jira.nuxeo.com/browse/NXP-25020).
+See [NXP-24583](https://hyland-sync.atlassian.net/browse/NXP-10573).
 {{! /multiexcerpt}}
 
 ### Complementary Information
@@ -302,12 +302,12 @@ See [NXP-24583](https://jira.nuxeo.com/browse/NXP-25020).
 <tr>
 <td colspan="1">`userResolverCreateIfNeeded`</td>
 <td colspan="1">Default value to `true`</td>
-<td colspan="1">[NXP-25062](https://jira.nuxeo.com/browse/NXP-25062)</td>
+<td colspan="1">[NXP-10567](https://hyland-sync.atlassian.net/browse/NXP-10567)</td>
 </tr>
 <tr>
 <td colspan="1">`userResolverUpdate`</td>
 <td colspan="1">Default value to `true`</td>
-<td colspan="1">[NXP-25062](https://jira.nuxeo.com/browse/NXP-25062)</td>
+<td colspan="1">[NXP-10567](https://hyland-sync.atlassian.net/browse/NXP-10567)</td>
 </tr>
 </tbody>
 </table>
@@ -348,7 +348,7 @@ If a more fine-grained configuration is needed than properties, the following ex
     </elasticSearchClient>
   </extension>
 ```
-See [NXP-26074](https://jira.nuxeo.com/browse/NXP-26074)
+See [NXP-10346](https://hyland-sync.atlassian.net/browse/NXP-10346)
 {{! /multiexcerpt}}
 
 #### MongoDB
@@ -383,7 +383,7 @@ If a more fine-grained configuration is needed than properties, the following ex
     </connection>
   </extension>
 ```
-See [NXP-26072](https://jira.nuxeo.com/browse/NXP-26072)
+See [NXP-10348](https://hyland-sync.atlassian.net/browse/NXP-10348)
 {{! /multiexcerpt}}
 
 #### Redis
@@ -414,7 +414,7 @@ If a more fine-grained configuration is needed than properties, the following ex
     </server>
   </extension>
 ```
-See [NXP-26073](https://jira.nuxeo.com/browse/NXP-26073)
+See [NXP-10347](https://hyland-sync.atlassian.net/browse/NXP-10347)
 {{! /multiexcerpt}}
 
 ### Code Changes
@@ -480,7 +480,7 @@ Some authentication endpoints need to be available with a `POST` without CSRF to
   </extension>
 ```
 
-See [NXP-25903](https://jira.nuxeo.com/browse/NXP-25903)
+See [NXP-4174](https://hyland-sync.atlassian.net/browse/NXP-4174)
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-10.3-code.csrf-protection'}}
@@ -496,7 +496,7 @@ On 7.10, 8.10 and 9.10, the behavior is now again allowed by default. To prevent
    </extension>
 ```
 
-See [NXP-25680](https://jira.nuxeo.com/browse/NXP-25680)
+See [NXP-25680 (Internal)](https://hyland.atlassian.net/browse/NXP-25680)
 {{! /multiexcerpt}}
 
 #### Directories
@@ -506,7 +506,7 @@ New directory query APIs using a `QueryBuilder`:
 - `Session.query(QueryBuilder, fetchReferences)`
 - `Session.queryIds(QueryBuilder)`
 
-See [NXP-19262](https://jira.nuxeo.com/browse/NXP-19262)
+See [NXP-11491](https://hyland-sync.atlassian.net/browse/NXP-11491)
 {{! /multiexcerpt}}
 
 #### Conversion
@@ -522,7 +522,7 @@ To disable the check, use the following contribution:
   <property name="nuxeo.convert.enforceSourceMimeTypeCheck">false</property>
 </extension>
 ```
-See [NXP-25840](https://jira.nuxeo.com/browse/NXP-25840)
+See [NXP-10395](https://hyland-sync.atlassian.net/browse/NXP-10395)
 {{! /multiexcerpt}}
 
 #### Transient Username and External Permissions
@@ -537,7 +537,7 @@ To enable back the uniqueness of the transient username computation, use the fol
   <property name="nuxeo.transient.username.unique">true</property>
 </extension>
 ```
-See [NXP-25828](https://jira.nuxeo.com/browse/NXP-25828)
+See [NXP-16785](https://hyland-sync.atlassian.net/browse/NXP-16785)
 {{! /multiexcerpt}}
 
 #### TrashService
@@ -549,7 +549,7 @@ Also, these transitions are deprecated as we DO NOT follow them anymore. As a co
 
 As a consequence of this backward mechanism, following these transitions on a proxy will remove them.
 
-See [NXP-25761](https://jira.nuxeo.com/browse/NXP-25761)
+See [NXP-16801](https://hyland-sync.atlassian.net/browse/NXP-16801)
 {{! /multiexcerpt}}
 
 #### {{> anchor 'keeping-old-comments'}} Keeping Old Comments
@@ -616,7 +616,7 @@ These properties are no longer read:
 - `LogCaptureFeature.FilterOn` now accepts a logger class instead of a logger name
 - You can now use Log4j 2 API in your code
 
-See [NXP-23863](https://jira.nuxeo.com/browse/NXP-23863)
+See [NXP-10743](https://hyland-sync.atlassian.net/browse/NXP-10743)
 {{! /multiexcerpt}}
 
 #### Use `NuxeoPrincipal` Instead of `Principal` in Most APIs
@@ -656,7 +656,7 @@ These APIs were previously deprecated or internal and have been removed.
 - DetachedNuxeoPrincipal
 - SimplePrincipal (use UserPrincipal instead)
 
-See [NXP-25910](https://jira.nuxeo.com/browse/NXP-25910)
+See [NXP-6179](https://hyland-sync.atlassian.net/browse/NXP-6179)
 {{! /multiexcerpt}}
 
 #### Thumbnail Resolution
@@ -670,7 +670,7 @@ THUMBNAIL_SIZE_PARAMETER_NAME // use ThumbnailConstants#THUMBNAIL_SIZE_PARAMETER
 
 THUMBNAIL_DEFAULT_SIZE // use ThumbnailConstants#THUMBNAIL_DEFAULT_SIZE instead
 ```
-See [NXP-24717](https://jira.nuxeo.com/browse/NXP-24717)
+See [NXP-10627](https://hyland-sync.atlassian.net/browse/NXP-10627)
 {{! /multiexcerpt}}
 
 #### REST API
@@ -712,7 +712,7 @@ public class BlobAppLinksJsonEnricher extends AbstractJsonEnricher<BlobProperty>
     }
 }
 ```
-See [NXP-26126](https://jira.nuxeo.com/browse/NXP-26126)
+See [NXP-10338](https://hyland-sync.atlassian.net/browse/NXP-10338)
 {{! /multiexcerpt}}
 
 ##### REST API Endpoints
@@ -726,14 +726,14 @@ The REST API now produces and consumes only application/json as content type:
 **Breaking Change:**
 - `org.nuxeo.ecm.automation.jaxrs.io.documents.JsonESDocumentWriter`, located in `nuxeo-automation-io` has moved to `org.nuxeo.elasticsearch.io.JsonESDocumentWriter`, located in `nuxeo-elasticsearch-core`. The `JsonESDocumentWriter` does not implement anymore `MessageBodyWriter<DocumentModel>`, you may need to update your code.
 
-See [NXP-25036](https://jira.nuxeo.com/browse/NXP-25036)
+See [NXP-1667](https://hyland-sync.atlassian.net/browse/NXP-1667)
 {{! /multiexcerpt}}
 
 #### Code Behavior Changes
 
 {{! multiexcerpt name='upgrade-10.3-code.nuxeooauthfilter'}}
 - To activate OAuth 1, an `<authenticationChain>` must be defined to include `<plugin>OAUTH1_AUTH</plugin>`.</br>
-See [NXP-25975](https://jira.nuxeo.com/browse/NXP-25975)
+See [NXP-6176](https://hyland-sync.atlassian.net/browse/NXP-6176)
 {{! /multiexcerpt}}
 
 {{! multiexcerpt name='upgrade-10.3-code.fulltext'}}
@@ -748,7 +748,7 @@ See [NXP-25975](https://jira.nuxeo.com/browse/NXP-25975)
 
   See the [full text documentation]({{page version='' space='nxdoc' page='repository-configuration'}}#full-text) for more information.
 
-  See [NXP-25716](https://jira.nuxeo.com/browse/NXP-25716)
+  See [NXP-10420](https://hyland-sync.atlassian.net/browse/NXP-10420)
 {{! /multiexcerpt}}
 
 
@@ -779,7 +779,7 @@ See [NXP-25975](https://jira.nuxeo.com/browse/NXP-25975)
 | WebUI.InitSeamContext           | Seam.InitContext            |
 | WebUI.RunOperationInSeam        | Seam.RunOperation           |
 
-See [NXP-22232](https://jira.nuxeo.com/browse/NXP-22232)
+See [NXP-6280](https://hyland-sync.atlassian.net/browse/NXP-6280)
 {{! /multiexcerpt}}
 
 
@@ -803,7 +803,7 @@ As a result:
 </dependency>
 ```
 
-See [NXP-25543](https://jira.nuxeo.com/browse/NXP-25543)
+See [NXP-1620](https://hyland-sync.atlassian.net/browse/NXP-1620)
 {{! /multiexcerpt}}
 
 #### Image Recompute
@@ -811,7 +811,7 @@ See [NXP-25543](https://jira.nuxeo.com/browse/NXP-25543)
 {{! multiexcerpt name='upgrade-10.3-operation.image-recompute'}}
 Added the `Picture.RecomputeViews` operation for administrators.
 
-See [NXP-25791](https://jira.nuxeo.com/browse/NXP-25791)
+See [NXP-4178](https://hyland-sync.atlassian.net/browse/NXP-4178)
 {{! /multiexcerpt}}
 
 ### Addons
@@ -827,7 +827,7 @@ boolean isOneToMany();
 ```
 to flag an importer as "one-to-many", ie. it creates more than one document for the given blob, typically `CSVZipImporter` or `ExportedZipImporter`.
 
-See [NXP-25797](https://jira.nuxeo.com/browse/NXP-25797)
+See [NXP-16790](https://hyland-sync.atlassian.net/browse/NXP-16790)
 
 **Deprecated**
 
@@ -846,7 +846,7 @@ NuxeoDriveWaitForAsyncCompletion
 NuxeoDriveGetChangeSummary#lastSyncActiveRootDefinitions
 ```
 
-See [NXP-24885](https://jira.nuxeo.com/browse/NXP-24885)
+See [NXP-10597](https://hyland-sync.atlassian.net/browse/NXP-10597)
 {{! /multiexcerpt}}
 
 ##### Remove Usage of Deprecated Code in Nuxeo-Drive-Server
@@ -890,7 +890,7 @@ FileSystemChangeFinder#getFileSystemChanges(CoreSession session, Set<IdRef> last
 
 NuxeoDriveManager#getChangeSummary(Principal principal, Map<String, Set<IdRef>> lastSyncRootRefs, long lowerBound)
 ```
-See [NXP-25844](https://jira.nuxeo.com/browse/NXP-25844)
+See [NXP-6182](https://hyland-sync.atlassian.net/browse/NXP-6182)
 {{! /multiexcerpt}}
 
 #### Nuxeo CSV
@@ -905,7 +905,7 @@ It is possible to use the old legacy date format (without time information) {{MM
   <property name="nuxeo.csv.import.legacyDateFormat">true</property>
 </extension>
 ```
-See [NXP-25219](https://jira.nuxeo.com/browse/NXP-25219)
+See [NXP-14766](https://hyland-sync.atlassian.net/browse/NXP-14766)
 {{! /multiexcerpt}}
 
 #### Nuxeo Diff
@@ -960,7 +960,7 @@ Added the `htmlConversionBlacklistedMimeTypes` extension point to the `org.nuxeo
       class="org.nuxeo.ecm.diff.content.MimeTypesDescriptor" />
   </extension-point>
 ```
-See [NXP-25208](https://jira.nuxeo.com/browse/NXP-25208)
+See [NXP-16863](https://hyland-sync.atlassian.net/browse/NXP-16863)
 {{! /multiexcerpt}}
 
 ### Complementary Information
@@ -1006,7 +1006,7 @@ Therefore, if you require a mount point (like a Docker volume) for all the binar
 
 This does not apply to binaries stored in S3 or in other locations that are not on the filesystem.
 
-See [NXP-26594](https://jira.nuxeo.com/browse/NXP-26594)
+See [NXP-10272](https://hyland-sync.atlassian.net/browse/NXP-10272)
 {{! /multiexcerpt}}
 
 #### Redis Activation
@@ -1021,7 +1021,7 @@ But now a redis template must be added instead:
 ```
 nuxeo.templates=default,...,redis
 ```
-See [NXP-26553](https://jira.nuxeo.com/browse/NXP-26553)
+See [NXP-10280](https://hyland-sync.atlassian.net/browse/NXP-10280)
 {{! /multiexcerpt}}
 
 ### Code Changes
@@ -1042,7 +1042,7 @@ Otherwise, a manual intervention on the KeyValueStore is possible to reverse the
 - `BULK_ID:status` by `status:BULK_ID`
 - `BULK_ID:command` by `command:BULK_ID`
 
-See [NXP-26559](https://jira.nuxeo.com/browse/NXP-26559)
+See [NXP-10279](https://hyland-sync.atlassian.net/browse/NXP-10279)
 {{! /multiexcerpt}}
 
 #### Rendition
@@ -1069,7 +1069,7 @@ See [NXP-26559](https://jira.nuxeo.com/browse/NXP-26559)
   RenditionServiceImpl#storeRendition(DocumentModel sourceDocument, Rendition rendition, RenditionDefinition renditionDefinition)
   ```
 
-See [NXP-25501](https://jira.nuxeo.com/browse/NXP-25501)
+See [NXP-26068](https://hyland-sync.atlassian.net/browse/NXP-26068)
 {{! /multiexcerpt}}
 
 #### KeyValueStore Implementation in SQL
@@ -1084,7 +1084,7 @@ A new Key/Value Store based on SQL is available. To configure a server to use it
   </store>
 </extension>
 ```
-See [NXP-25604](https://jira.nuxeo.com/browse/NXP-25604)
+See [NXP-10446](https://hyland-sync.atlassian.net/browse/NXP-10446)
 {{! /multiexcerpt}}
 
 #### User Actions in Web UI
@@ -1099,9 +1099,9 @@ To achieve this the following actions took place:
 - Actions must now expose a `show-label` property, which will be set by the menu when they are placed inside the dropdown.
 - It is up to the actions to know how to display the label when the `show-label` property is set.
 
-See [ELEMENTS-738](https://jira.nuxeo.com/browse/ELEMENTS-738) for more details.
+See [ELEMENTS-886](https://hyland-sync.atlassian.net/browse/ELEMENTS-886) for more details.
 
-This new menu was implemented on Web UI on user actions context. (see [NXP-25146](https://jira.nuxeo.com/browse/NXP-25146))
+This new menu was implemented on Web UI on user actions context. (see [NXP-10547](https://hyland-sync.atlassian.net/browse/NXP-10547))
 
 In this context, three slots, to which actions are contributed, were wrapped in a responsive menu: `DOCUMENT_ACTIONS`, `BLOB_ACTIONS` and `RESULTS_SELECTION_ACTIONS`.
 
@@ -1114,7 +1114,7 @@ These variables can be overridden in the themes.
 
 ##### Customize Actions in Action Menus
 
-As part of [NXP-25146](https://jira.nuxeo.com/browse/NXP-25146), the `max-with` of these three menus can be customized in your themes with three CSS variables:
+As part of [NXP-10547](https://hyland-sync.atlassian.net/browse/NXP-10547), the `max-with` of these three menus can be customized in your themes with three CSS variables:
 
 `--nuxeo-browser-actions-menu-max-width`: for the document actions menu.
 
@@ -1160,7 +1160,7 @@ Every action must have a `showLabel` property, and it is responsible for represe
 
 For more examples on how to do this process, please check Web UI’s [migration commit](https://github.com/nuxeo/nuxeo-web-ui/commit/60d5b637ef093d8279447d550391e686771ba115).
 
-See [NXP-25128](https://jira.nuxeo.com/browse/NXP-25128)
+See [NXP-213](https://hyland-sync.atlassian.net/browse/NXP-213)
 {{! /multiexcerpt}}
 
 #### SAML Icon Displayed on Login Page
@@ -1189,7 +1189,7 @@ See [NXP-25128](https://jira.nuxeo.com/browse/NXP-25128)
   LoginScreenConfig#registerLoginProvider(String name, String iconUrl, String link, String label, String description, LoginProviderLinkComputer computer)
   ```
 
-See [NXP-25837](https://jira.nuxeo.com/browse/NXP-25837)
+See [NXP-25995](https://hyland-sync.atlassian.net/browse/NXP-25995)
 {{! /multiexcerpt}}
 
 #### FileManager
@@ -1239,7 +1239,7 @@ Custom importers implementing `FileImporter` or extending `AbstractFileImport` m
 
 See [this commit](https://github.com/nuxeo/nuxeo-platform-audio/commit/1f66c60c35464d0f2cc3a8753b16d50e08952668#diff-700f7eedc28d874cdf4555e1871d550f) for an example of migration to `#createOrUpdate(FileImporterContext)`.
 
-See [NXP-26178](https://jira.nuxeo.com/browse/NXP-26178)
+See [NXP-14722](https://hyland-sync.atlassian.net/browse/NXP-14722)
 {{! /multiexcerpt}}
 
 #### VersioningService
@@ -1247,7 +1247,7 @@ See [NXP-26178](https://jira.nuxeo.com/browse/NXP-26178)
 {{! multiexcerpt name='upgrade-10.3-code.versioningservice'}}
 `org.nuxeo.ecm.core.versioning.VersioningService` has been deprecated, you should now use `org.nuxeo.ecm.core.api.versioning.VersioningService`.
 
-See [NXP-26423](https://jira.nuxeo.com/browse/NXP-26423)
+See [NXP-1550](https://hyland-sync.atlassian.net/browse/NXP-1550)
 {{! /multiexcerpt}}
 
 #### Operation Changes
@@ -1263,7 +1263,7 @@ curl -v -H 'Content-Type:application/json' -d '{"params": {"query": "SELECT * FR
 Administrator:Administrator
 http://localhost:8080/nuxeo/site/automation/RecomputeThumbnails
 ```
-See [NXP-26282](https://jira.nuxeo.com/browse/NXP-26282)
+See [NXP-4166](https://hyland-sync.atlassian.net/browse/NXP-4166)
 {{! /multiexcerpt}}
 
 ##### Create Document From Blob with Properties
@@ -1272,7 +1272,7 @@ A new atomic operation `FileManager.ImportWithProperties` has been added allowin
 
 See [FileManagerImportWithProperties](https://github.com/nuxeo/nuxeo/blob/release-10.10/nuxeo-features/nuxeo-automation/nuxeo-automation-features/src/main/java/org/nuxeo/ecm/automation/core/operations/services/FileManagerImportWithProperties.java)
 
-See [NXP-26178](https://jira.nuxeo.com/browse/NXP-26178)
+See [NXP-14722](https://hyland-sync.atlassian.net/browse/NXP-14722)
 
 <!--
 ### Addons

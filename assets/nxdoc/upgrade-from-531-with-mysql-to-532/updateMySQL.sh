@@ -2,7 +2,7 @@
 
 # this script upgrades the database structure
 # it converts the id involved in constraints (foreign keys) to BINARY type
-# see https://jira.nuxeo.com/browse/NXP-5183
+# see https://hyland.atlassian.net/browse/NXP-5183
 # it is needed if you plan to upgrade your Nuxeo DM <= 5.3.1 to Nuxeo DM >= 5.3.2
 
 DB_HOST=localhost

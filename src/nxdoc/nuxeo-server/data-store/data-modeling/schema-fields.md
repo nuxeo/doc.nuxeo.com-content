@@ -155,7 +155,7 @@ A schema can express that a field has a _default value_. When this is the case, 
 
 ## Delta Updates
 
-Since Nuxeo Platform 6.0 ([NXP-15103](https://jira.nuxeo.com/browse/NXP-15103)) a new update model for `Long` properties is available using `DeltaLong`.
+Since Nuxeo Platform 6.0 ([NXP-4747](https://hyland-sync.atlassian.net/browse/NXP-4747)) a new update model for `Long` properties is available using `DeltaLong`.
 
 A `DeltaLong` is stored as a `Long`, but when used in the Java API to update a field (`DocumentModel.setPropertyValue()`) it specifies that the update should be done as an increment at the storage level rather than as a replacement of the old value. This allows for concurrent updates that don't lose value.
 

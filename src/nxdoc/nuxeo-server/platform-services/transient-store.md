@@ -206,7 +206,7 @@ The garbage collection:
 
 It relies on the `BatchManagerCache` transient store which in fact is not registered so it falls back on the `default` transient store, this is to allow overriding the configuration if needed.
 
-See the "Batch Upload Example" section of [NXP-18050](https://jira.nuxeo.com/browse/NXP-18050) for details.
+See the "Batch Upload Example" section of [NXP-11711](https://hyland-sync.atlassian.net/browse/NXP-11711) for details.
 
 ### TransientStoreWork
 

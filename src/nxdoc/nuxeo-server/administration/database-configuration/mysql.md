@@ -67,7 +67,7 @@ If you choose MySQL for your Nuxeo project, you should know that in the past, we
 *   Prior to MySQL 5.6, configuration of fulltext features required external plugins to change things like stop words or stemming rules ([reference](http://dev.mysql.com/doc/refman/5.5/en/fulltext-stopwords.html)). Since MySQL 5.6 this is not a problem anymore ([reference](http://dev.mysql.com/doc/refman/5.6/en/fulltext-stopwords.html)).
 *   It is not possible to get proper relevance ranking for boolean full-text results, or to normalize the relevance between 0 and 1\. This can lead to imprecise fulltext results.
 *   MySQL has a 64 KB row size limit, which means that it is not possible to put more than a few long `VARCHAR()` columns in a table or a schema. This means any custom schemas created for Nuxeo have to be carefully defined to not contain too many string fields.
-    **Note:** MySQL is not alone in having row size limitations, and it is possible to use a `TEXT`/`CLOB` column to work around the size limit by specifying the field as `<field type="largetext">`; see [NXP-3993](http://jira.nuxeo.com/browse/NXP-3993).)
+    **Note:** MySQL is not alone in having row size limitations, and it is possible to use a `TEXT`/`CLOB` column to work around the size limit by specifying the field as `<field type="largetext">`; see [NXP-15792](https://hyland-sync.atlassian.net/browse/NXP-15792).)
 *   In MySQL, equality tests for strings are case-insensitive. This means that some custom application queries may confuse uppercase and lowercase.
 
 ### Limitations That Impact Performance

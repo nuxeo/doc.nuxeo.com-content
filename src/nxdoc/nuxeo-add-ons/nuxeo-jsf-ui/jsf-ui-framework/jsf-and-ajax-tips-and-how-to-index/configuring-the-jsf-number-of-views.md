@@ -79,6 +79,6 @@ nuxeo.jsf.numberOfLogicalViews=25
 
 Related JIRA issues:
 
-*   [NXP-9177](https://jira.nuxeo.com/browse/NXP-9177)<span class="link-summary">: Reduce default number of view in JSF</span>
-*   [NXP-11423](https://jira.nuxeo.com/browse/NXP-11423): <span class="link-summary">Allow configuring the number of JSF logical views</span>
-*   [NXP-11677](https://jira.nuxeo.com/browse/NXP-11677): <span class="link-summary">Make JSF/Seam more resiliant to mulithreaded navigation</span>
+*   [NXP-13553](https://hyland-sync.atlassian.net/browse/NXP-13553)<span class="link-summary">: Reduce default number of view in JSF</span>
+*   [NXP-12922](https://hyland-sync.atlassian.net/browse/NXP-12922): <span class="link-summary">Allow configuring the number of JSF logical views</span>
+*   [NXP-12866](https://hyland-sync.atlassian.net/browse/NXP-12866): <span class="link-summary">Make JSF/Seam more resiliant to mulithreaded navigation</span>

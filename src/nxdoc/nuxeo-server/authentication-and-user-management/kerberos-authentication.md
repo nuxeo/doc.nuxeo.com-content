@@ -205,7 +205,7 @@ Before you install and configure Kerberos on your Nuxeo Platform, you need to se
 
     **Note**: You must have configured the Kerberos setup in nuxeo.conf before installing the package. Otherwise package installation will fail.
 2. Install the Nuxeo Kerberos addon. {{{multiexcerpt 'MP-installation-easy' page='generic-multi-excerpts'}}}<br/>
-If you use the Admin Center, you will have to restart the server **twice** due to [NXP-15592](https://jira.nuxeo.com/browse/NXP-15592).
+If you use the Admin Center, you will have to restart the server **twice** due to [NXP-20338](https://hyland-sync.atlassian.net/browse/NXP-20338).
 
 ### Manually
 

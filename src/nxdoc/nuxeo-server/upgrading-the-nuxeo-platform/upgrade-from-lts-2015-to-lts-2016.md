@@ -214,13 +214,13 @@ Thus the following changes in [nuxeo-distribution](https://github.com/nuxeo/nuxe
 Force Automation properties value to be trimmed (default:`false`)
 </td>
 <td colspan="1">
-[NXP-19170](https://jira.nuxeo.com/browse/NXP-19170)
+[NXP-27686](https://hyland-sync.atlassian.net/browse/NXP-27686)
 </td>
 </tr>
 <tr>
 <td colspan="1">`nuxeo.picture.migration.enabled`</td>
 <td colspan="1">When set to `false` allows to disable the picture migration that is run on startup and that can be slow on big volume.</td>
-<td colspan="1">[NXP-19812](https://jira.nuxeo.com/browse/NXP-19812)</td>
+<td colspan="1">[NXP-11386](https://hyland-sync.atlassian.net/browse/NXP-11386)</td>
 </tr>
 </tbody>
 </table>
@@ -238,7 +238,7 @@ Force Automation properties value to be trimmed (default:`false`)
 
 </td><td colspan="1">
 
-[NXP-18565](https://jira.nuxeo.com/browse/NXP-18565)
+[NXP-27884](https://hyland-sync.atlassian.net/browse/NXP-27884)
 
 </td></tr><tr><td colspan="1">
 
@@ -250,13 +250,13 @@ Force Automation properties value to be trimmed (default:`false`)
 
 </td><td colspan="1">
 
-[NXP-17396](https://jira.nuxeo.com/browse/NXP-17396)
+[NXP-4630](https://hyland-sync.atlassian.net/browse/NXP-4630)
 
 </td></tr>
 <tr>
 <td colspan="1">`elastcisearch.reindex.onStartup`</td>
 <td colspan="1">**Moved** to `elasticsearch.reindex.onStartup`</td>
-<td colspan="1">[NXP-20867](https://jira.nuxeo.com/browse/NXP-20867)</td>
+<td colspan="1">[NXP-27256](https://hyland-sync.atlassian.net/browse/NXP-27256)</td>
 </tr>
 </tbody></table></div>
 
